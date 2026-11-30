@@ -1,0 +1,14 @@
+'ZeroDivisors.rather_conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]
+'ZeroDivisors.rather_conjecture_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]

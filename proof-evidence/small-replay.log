@@ -1,0 +1,102 @@
+Rebuilding 34 local modules. Package modules: 2990.
+Building ResidualIndex
+Building PageTraversal
+Building BinomialCertificate
+Building ZeroDivisors
+Building GraphCount
+Building BlockPolynomial
+Building DivisorClasses
+Building CompressedPolynomial
+Building FiniteVerifier
+<PROJECT>\FiniteVerifier.lean:712:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Building PairUpper
+<PROJECT>\PairUpper.lean:98:48: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, g, r, Nat.sub_zero, Nat.zero_le, mul_zero, ite_self, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Building SmallShapes
+Building FastOrders
+Building FactoredVerifier
+Building GroupExpansion
+<PROJECT>\GroupExpansion.lean:131:17: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROJECT>\GroupExpansion.lean:335:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROJECT>\GroupExpansion.lean:513:21: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROJECT>\GroupExpansion.lean:616:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Building Smoothing
+<PROJECT>\Smoothing.lean:49:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROJECT>\Smoothing.lean:46:15: warning: This simp argument is unused:
+  pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [row, not_le.mpr neg, Nat.choose_eq_zero_of_lt out]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROJECT>\Smoothing.lean:208:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROJECT>\Smoothing.lean:243:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROJECT>\Smoothing.lean:281:8: warning: automatically included section variable(s) unused in theorem `_private.Smoothing.0.Smoothing.mem_sets`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROJECT>\Smoothing.lean:285:8: warning: automatically included section variable(s) unused in theorem `_private.Smoothing.0.Smoothing.safe_sub`:
+  [DecidableEq α]
+  [DecidableRel R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableRel R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROJECT>\Smoothing.lean:310:71: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [row, sub_nonneg, Nat.cast_le, sk, ↓reduceIte, Int.toNat_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROJECT>\Smoothing.lean:376:56: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [family, sets, Finset.mem_powersetCard, and_assoc, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Building SmoothingArithmetic
+Building FiniteGrowth
+Building MixtureBounds
+Building CenterMass
+Building ShortMass
+Building CenterCriterion
+Building CutoffArithmetic
+Building CutoffWitness
+Building RatherCutoff
+Building OrientedClasses
+Building FiniteCoverCore
+Building FiniteCover
+Building FiniteSieve
+Building FactoredGrowth
+Building HardTail
+Building AutoResidual
+Building IndexedReplay
+Building ResidualAcceleration
+Building SmallPassRuntime
+Plugin build took 296.2s. Starting SmallPassCertificate.
+Certificate checked in 159.3s.

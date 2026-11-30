@@ -1,0 +1,40 @@
+Mode final. Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release). Source <PROJECT>. Output D:\Temp\rather-verified-clean-final-02.
+Staged FiniteCoverageCertificate from <LOCAL_PROFILE>\AppData\Local\Temp\rather-lean433-build\FiniteCoverageCertificate.olean
+Staged SmallPassCertificate from D:\Temp\rather-small-proof\SmallPassCertificate.olean
+Staged HardPassCertificate from D:\Temp\rather-hard-clean-20261130\HardPassCertificate.olean
+Staged SmallResidualRange from <LOCAL_PROFILE>\AppData\Local\Temp\rather-lean433-build\SmallResidualRange.olean
+Staged IndexAssembly from <LOCAL_PROFILE>\AppData\Local\Temp\rather-lean433-build\IndexAssembly.olean
+Staged Mode from <LOCAL_PROFILE>\AppData\Local\Temp\rather-lean433-build\Mode.olean
++ D:\Temp\erdos287-lean433\lean-4.33.1-windows\bin\lean.EXE -j1 --root=<PROJECT> -o D:\Temp\rather-verified-clean-final-02\RatherConjecture.olean <PROJECT>\RatherConjecture.lean
+def ZeroDivisors.Conjecture : Prop :=
+∀ (n : ℕ), 2 ≤ n → ZeroDivisors.Unimodal (ZeroDivisors.coefficients n)
+'ZeroDivisors.rather_conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]
+'ZeroDivisors.rather_conjecture_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]
++ D:\Temp\erdos287-lean433\lean-4.33.1-windows\bin\lean.EXE -j1 --root=D:\Temp\rather-verified-clean-final-02 D:\Temp\rather-verified-clean-final-02\ReplayAxiomAudit.lean
+'ZeroDivisors.rather_conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]
+'ZeroDivisors.rather_conjecture_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ FiniteCoverageCertificate.all_blocks_checked._native.native_decide.ax_1_1,
+ HardPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ SmallPassCertificate.all_pages_pass._native.native_decide.ax_1_1,
+ Rather.SmallResidualRange.acceptance._native.native_decide.ax_1_1]
+Checked ZeroDivisors.rather_conjecture, ZeroDivisors.rather_conjecture_mode. Lean audit: D:\Temp\rather-verified-clean-final-02\axioms.txt
