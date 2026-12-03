@@ -1,0 +1,5 @@
+width 0 permutation pairs 1 distinct tables 1 ordered table comparisons 1 all three triangles pass
+width 1 permutation pairs 4 distinct tables 3 ordered table comparisons 9 all three triangles pass
+width 2 permutation pairs 36 distinct tables 7 ordered table comparisons 49 all three triangles pass
+width 3 distinct tables 30 conditioned obstruction [((1, 2, 0, 3), (1, 2, 3, 0)), ((1, 2, 3, 0), (1, 2, 3, 0))] AB AC BC [18, 6, 0]
+width 4 distinct tables 239 conditioned obstruction [((0, 2, 3, 1, 4), (1, 2, 3, 4, 0)), ((1, 2, 3, 4, 0), (1, 2, 3, 4, 0))] AB AC BC [36, 12, 0]

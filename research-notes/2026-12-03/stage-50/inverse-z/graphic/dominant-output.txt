@@ -1,0 +1,15 @@
+complement 2 polynomial regions 10
+complement 3 polynomial regions 21
+complement 4 polynomial regions 36
+complement 5 polynomial regions 55
+complement 6 polynomial regions 78
+complement 7 polynomial regions 105
+complement 8 polynomial regions 136
+complement 9 polynomial regions 171
+complement 10 polynomial regions 210
+complement 11 polynomial regions 253
+complement 12 polynomial regions 300
+complement 13 polynomial regions 351
+complement 14 polynomial regions 406
+complement 15 polynomial regions 465
+complement 16 polynomial regions 528

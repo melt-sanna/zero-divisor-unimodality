@@ -1,0 +1,10 @@
+length 0 cumulative renewals 1 first interlacing failures {}
+length 1 cumulative renewals 4 first interlacing failures {}
+length 2 cumulative renewals 13 first interlacing failures {}
+length 3 cumulative renewals 40 first interlacing failures {}
+length 4 cumulative renewals 121 first interlacing failures {}
+length 5 cumulative renewals 364 first interlacing failures {}
+length 6 cumulative renewals 1093 first interlacing failures {}
+length 7 cumulative renewals 3280 first interlacing failures {}
+length 8 cumulative renewals 9841 first interlacing failures {}
+length 9 cumulative renewals 29524 first interlacing failures {}

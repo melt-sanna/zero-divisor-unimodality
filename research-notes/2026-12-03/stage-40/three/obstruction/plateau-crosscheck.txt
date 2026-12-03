@@ -1,0 +1,1 @@
+independent row-color and connected-animal enumerations agree through total interface length 17: 14902

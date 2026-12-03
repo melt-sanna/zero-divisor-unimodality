@@ -1,0 +1,12 @@
+through M 0
+through M 250
+through M 500
+through M 750
+through M 1000
+through M 1250
+through M 1500
+through M 1750
+through M 2000
+size distribution {0: 1, 1: 2, 2: 4, 3: 8, 4: 17, 5: 38, 6: 98, 7: 306, 8: 1724, 9: 383172}
+covered 2198 case counts {'rank<=3': 676, 'full': 979, 'simplification': 543}
+full-group dominance tests 4195 exact character tests 507

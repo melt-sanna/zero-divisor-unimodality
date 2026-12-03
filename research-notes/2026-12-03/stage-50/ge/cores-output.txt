@@ -1,0 +1,4 @@
+vertices 1 connected labelled cores 1 {'at least two ports on a vertex': 1}
+vertices 2 connected labelled cores 3 {'at least two ports on a vertex': 3}
+vertices 3 connected labelled cores 36 {'at least two ports on a vertex': 36}
+vertices 4 connected labelled cores 647 {'at least two ports on a vertex': 612, 'parallel edges': 6, 'loop': 28, 'K4': 1}

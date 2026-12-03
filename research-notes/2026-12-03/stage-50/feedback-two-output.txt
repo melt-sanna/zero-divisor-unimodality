@@ -1,0 +1,3 @@
+endpoint assignments checked by independent circuit enumeration: 58
+three disjoint switches, crossing count multiplicities: [(0, 1), (1, 3), (2, 3), (3, 1)]
+circuit coefficients, constant term first: [0, 48, 106, 87, 37, 9, 1]

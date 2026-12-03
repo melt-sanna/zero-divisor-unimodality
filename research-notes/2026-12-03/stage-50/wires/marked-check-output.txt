@@ -1,0 +1,2 @@
+permutation sizes checked: 2 through 34
+polarized inequalities verified: 190366

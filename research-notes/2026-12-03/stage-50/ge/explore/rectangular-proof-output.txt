@@ -1,0 +1,3 @@
+Direct trace of planar medial vs electrical transfer: 14 comparisons passed.
+Cayley-Hamilton checks: 135 residuals for each of two recurrences; eight real pole residues enclosed.
+k=1..8 strong inequalities passed; at k=8 certified 3(5k-2)delta < 1: 133211923334604/224403961796875

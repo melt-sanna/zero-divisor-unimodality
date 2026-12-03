@@ -1,0 +1,75 @@
+{
+  "source": "https://paulbalduf.com/wp-content/uploads/2024/12/leading_4-19.tar.bz2",
+  "sha256": "14b06ed6f3aea382ff824d578c73df4e6dc5cb4380acfade8443758a2c6f649b",
+  "files": {
+    "leading_4": {
+      "graphs": 1,
+      "planar": 1
+    },
+    "leading_5": {
+      "graphs": 2,
+      "planar": 0
+    },
+    "leading_6": {
+      "graphs": 3,
+      "planar": 1
+    },
+    "leading_7": {
+      "graphs": 2,
+      "planar": 1
+    },
+    "leading_8": {
+      "graphs": 22,
+      "planar": 2
+    },
+    "leading_9": {
+      "graphs": 10,
+      "planar": 2
+    },
+    "leading_10": {
+      "graphs": 4,
+      "planar": 2
+    },
+    "leading_11": {
+      "graphs": 205,
+      "planar": 11
+    },
+    "leading_12": {
+      "graphs": 57,
+      "planar": 8
+    },
+    "leading_13": {
+      "graphs": 14,
+      "planar": 5
+    },
+    "leading_14": {
+      "graphs": 2278,
+      "planar": 76
+    },
+    "leading_15": {
+      "graphs": 425,
+      "planar": 38
+    },
+    "leading_16": {
+      "graphs": 57,
+      "planar": 14
+    },
+    "leading_17": {
+      "graphs": 29840,
+      "planar": 558
+    },
+    "leading_18": {
+      "graphs": 4151,
+      "planar": 219
+    },
+    "leading_19": {
+      "graphs": 341,
+      "planar": 50
+    }
+  },
+  "valleys": [],
+  "normalization_errors": [],
+  "log_concavity_failures": [],
+  "total_graphs": 37412,
+  "total_valleys": 0
+}

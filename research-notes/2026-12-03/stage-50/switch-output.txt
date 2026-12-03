@@ -1,0 +1,7 @@
+wires 2 permutations 2 TV after two blocks 0
+wires 3 permutations 6 TV after two blocks 1/24
+wires 4 permutations 24 TV after two blocks 163/1536
+wires 5 permutations 120 TV after two blocks 7429/40960
+wires 6 permutations 720 TV after two blocks 16514107/62914560
+local blocks 1 original counts [0, 8, 12, 4] switch counts [0, 12, 16, 4] TV 1/24
+local blocks 2 original counts [0, 8, 12, 4] switch counts [0, 352, 512, 160] TV 1/96

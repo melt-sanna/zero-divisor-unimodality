@@ -1,0 +1,10 @@
+narrowMasks=21468 usableFixedMasks=73537 corePlans=129040 noOneMoveExit=56
+distanceAboveTwo=0 outerThetaAmongMisses=56
+masks 1583359 64969983744 3747909632
+AAAAAA
+AABBBA
+CABCBB
+CAACCB
+CCCCCB
+CCBBBB
+

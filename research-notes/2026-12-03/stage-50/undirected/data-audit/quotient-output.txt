@@ -1,0 +1,2 @@
+non-log-concave quotient: /5678/3478/3456/68/57/8/7/// [0, 4308, 1962, 274, 16, 1]
+quotients checked: 37412 nonunimodal quotients: 0

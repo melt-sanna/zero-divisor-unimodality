@@ -1,0 +1,8 @@
+sheets 7 rank 6 selections 16 initial zeros 0 changed zeros 0
+sheets 8 rank 6 selections 16 initial zeros 0 changed zeros 0
+sheets 10 rank 6 selections 16 initial zeros 0 changed zeros 0
+sheets 14 rank 6 selections 16 initial zeros 239 changed zeros 0
+sheets 8 rank 8 selections 23 initial zeros 0 changed zeros 0
+sheets 9 rank 10 selections 79 initial zeros 0 changed zeros 0
+sheets 10 rank 12 selections 414 initial zeros 0 changed zeros 0
+sheets 13 rank 8 selections 23 initial zeros 0 changed zeros 0

@@ -1,0 +1,9 @@
+fixed closures 945 distinct labeled signatures 35 minimum normalized coordinate 3/14
+forest counts by components {1: 20267, 2: 17475, 3: 8505, 4: 3150, 5: 945} total 50342 distinct rows 2508
+minimum normalized strong margin by components
+1 327/5491 81 (3648, 2976, 3712)
+2 827/19602 27 (848, 1232, 1088)
+3 96/2809 9 (320, 224, 304)
+4 11/361 3 (80, 112, 112)
+5 2/45 1 (32, 48, 40)
+overall (Fraction(11, 361), 4, 3, (80, 112, 112))

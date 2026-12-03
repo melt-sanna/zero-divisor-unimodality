@@ -1,0 +1,14 @@
+edges 2 distinct terminal states 2
+edges 3 distinct terminal states 4
+edges 4 distinct terminal states 10
+edges 5 distinct terminal states 24
+edges 6 distinct terminal states 66
+edges 7 distinct terminal states 180
+edges 8 distinct terminal states 522
+edges 9 distinct terminal states 1526
+edges 10 distinct terminal states 4608
+edges 11 distinct terminal states 14082
+edges 12 distinct terminal states 43730
+seed 58127 checks 184754 max_edges_seen 160 resampled 29507
+highest adjacent product / center squared 2251799813736397/103968 21658585466.0703
+centered triple [4503599627472794, 1824, 16] network,index,edges ('p(p(p(s(p(p(p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e)))))),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e))))))),p(p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e)))))),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e)))))))),p(p(p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e)))))),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e))))))),p(p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e)))))),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),p(s(e,e),s(e,e))))))))),s(p(e,s(e,e)),p(e,p(s(e,e),p(s(e,e),s(p(e,e),p(e,e))))))),p(e,s(e,s(e,p(e,p(e,p(e,p(e,e)))))))),p(e,e))', 62, 118)

@@ -1,0 +1,37 @@
+# Near-deterministic admissible switches may be asymmetric
+
+Fix a finite gadget, a default transition at each vertex, and a connected contact multigraph whose vertices are the two default open trails a,b and h default circles. Give switch e default weight one and the two alternative weights
+
+    w_e^+(t)=t u_e+O(t²),    w_e^-(t)=t u_e+O(t²),    u_e>0.
+
+The two alternatives can be unequal, with either sign: require their local triple to lie in the conjectured region S. No two-glue or planarity restriction is imposed. If the contact graph contains an a-to-b path with an internal vertex distinct from a,b, the composite signature lies **strictly** in S for all sufficiently small positive t. Constants and rates here are fixed for this gadget. This assertion addresses genuinely unequal switches. It does not claim arbitrary independent rates.
+
+Let F,T be the weighted two-root forest and spanning tree sums of the contact graph with weights u_e, and U the spanning unicycle sum restricted to unique cycles passing through both roots. Contact loops are in neither T nor a qualifying cycle. Let E_ab denote direct a-b contact edges. The equal-switch coefficient argument gives leading A=2^h t^h F(1+O(t)) and each other count 2^h t^(h+1) T(1+O(t)); here the two latter counts can be put in either order. For unicyclic supports contributing to their signed difference at order h+2, their leading weights are unchanged by replacing tu_e by w_e^+ or w_e^-. Thus the same unsigned bound 2^(h+1) U applies there.
+
+**Tree supports and signs.** For a spanning tree of active switches, prune branches not lying on its unique a-b path. Switching each such edge splices a closed default circuit to the adjacent circuit or trail; both choices are allowed and their weights add. What is left is a chain where each intermediate default circle has two distinguished contact sites and therefore two arcs between them. Each switch matches the two incoming ends to the two outgoing ends in one of two possible orders. The endpoint pairing is the parity of the composition of these bijections (up to a fixed exchange of labels). Consequently the absolute signed difference between the two crossed terminal counts on this support is exactly
+
+    product_(edges off the a-b path) (w_e^+ + w_e^-)
+    times product_(edges on the a-b path) |w_e^+ - w_e^-|.
+
+The formula is unaffected by fixed orientations or by swapping the names of the two alternatives. For a local triple (1,max,min) in S, max-min <= (1+min)atanh(min)-min = min²+O(min³). A spanning tree with a-b path of length at least two thus contributes O(t^(h+3)) to the signed difference. At length one it consists of one direct edge e and a two-root forest, giving at most 2^h F sum_(e in E_ab) u_e² to the absolute order h+2 coefficient (or the corresponding limsup for nonanalytic weights). Overall
+
+    limsup_(t->0) |B-C| / (2^h t^(h+2))
+       <= 2U + F sum_(e in E_ab) u_e².
+
+**The strict margin.** For each edge e incident to a with other endpoint x, put g_e=u_e P_x(hit b before a) for the conductance walk (set g_e=u_e when x=b and zero for a self-loop). The refined collision argument gives
+
+    T² - 2 F U >= F² sum_(e incident to a) g_e².
+
+For completeness, the rates of successful walks from a to b with first edge e are g_e. Their total is the effective conductance T/F. Successful path measure weights the initial edge by u_e and every subsequent step by the usual transition probability until the first arrival at a or b. Path reversal preserves this unnormalized measure for b-to-a walks, since each trajectory has weight equal to its edge conductance product divided by the product of the intervening vertex conductance sums. Thus an independent successful pair with the same first (from a) and last (into a) edge has mass sum_e g_e². Wilson's first nonroot walk retains its starting neighbor x in its loop erasure; a backward successful walk entering a across the same e must hit x. It cannot be the second nonintersecting opposite-root branch. If e is direct, the only event starting at a and ending at a via the same direct edge in the two independent excursions is using this edge immediately in both directions; a unicycle cannot use the same undirected edge twice. This proves the subtraction, including parallel direct edges. More explicitly the accepted Wilson mass times F enumerates oriented unicycles by deleting the two root outgoing arcs (two orientations per unicycle); the root-forest event requires opposite root attachments. The second raw walk must avoid the first loop-erased branch to contribute, so the claimed collision exclusion is valid even when the two raw walks intersect elsewhere.
+
+Every direct e has g_e=u_e. A simple indirect path furnishes a further edge at a with g_e>0, since its initial neighbor may follow the rest of the path to b without entering a. Therefore
+
+    2 F U + F² sum_(e in E_ab) u_e² < T².
+
+It follows that limsup A|B-C|/min(B,C)² < 1. Since (A+C)atanh(C/A)-C >= C²/A for 0<C<A, the strict Ge–Štefankovič bound follows after sorting the two small counts. The same proof works without an indirect path if at least one direct edge has limsup |w_e^+-w_e^-|/t² strictly below u_e². When only direct contacts transport current and all direct anisotropies saturate their quadratic budget, this argument provides no strict margin.
+
+Unequal alternatives without local admissibility cannot be allowed in general. One quartic vertex with weights (1,2t,t) already violates the target for sufficiently small t.
+
+**A second strictness test for direct contacts.** If a,b are joined only by direct current-carrying edges, orient the two default trails and list their direct contact sites in order on each. If these orders are neither identical nor reverses, there is also strictness, even with saturated local anisotropies. Indeed every qualifying unicycle uses two direct edges e,f as its core, plus any two-root forest. Adding the two distinct direct edges to any such forest always gives a qualifying unicycle. The forest is pruned as above, so it does not change the order of the original direct sites or which terminal type a pair of active direct switches favors. For clarity take the two sites in their order along the first default trail. If they have the same order along the second, their two active switches have four equally weighted settings to leading order: the two crossovers restore the default pairing, two turnbacks create an internal circle, and the two mixed settings both pair the two entrance terminals together. If the order on the second trail is reversed, its entrance and exit exchange roles in these last two routings. Thus the two order patterns contribute with opposite signs to B-C. Their positive weights make the absolute unicycle bound strictly smaller than 2U whenever both patterns occur. Together with the direct-edge anisotropy bound this supplies the required strict margin.
+
+In particular, for gadgets consisting solely of two default trails that meet once at each vertex, with no self-contact and no default closed circuit, this covers every nonmonotone permutation of their contact sites. The monotone cases (allowing global reversal of the second trail) are ordinary iterated 2-glues, and the paper's Theorem 7 gives membership at *arbitrary* admissible local weights. For a monotone chain on the boundary of S that theorem need not give strict membership. These conclusions for two fully intersecting trails are independent of the separate sparse-switch enumerator.

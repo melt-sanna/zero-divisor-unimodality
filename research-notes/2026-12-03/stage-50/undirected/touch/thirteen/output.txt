@@ -1,0 +1,19 @@
+12 (4,) {'kernels': 2, 'assignments': 20, 'distinct_within_profile': 10}
+12 (3, 3) {'kernels': 2, 'assignments': 111, 'distinct_within_profile': 39}
+11 (6,) {'kernels': 5, 'assignments': 180, 'distinct_within_profile': 56}
+11 (5, 3) {'kernels': 5, 'assignments': 582, 'distinct_within_profile': 205}
+11 (4, 4) {'kernels': 5, 'assignments': 800, 'distinct_within_profile': 80}
+11 (4, 3, 3) {'kernels': 9, 'assignments': 2652, 'distinct_within_profile': 399}
+11 (3, 3, 3, 3) {'kernels': 5, 'assignments': 2424, 'distinct_within_profile': 214}
+10 (8,) {'kernels': 17, 'assignments': 952, 'distinct_within_profile': 200}
+10 (7, 3) {'kernels': 23, 'assignments': 3290, 'distinct_within_profile': 760}
+10 (6, 4) {'kernels': 24, 'assignments': 4656, 'distinct_within_profile': 501}
+10 (6, 3, 3) {'kernels': 41, 'assignments': 11056, 'distinct_within_profile': 1648}
+10 (5, 5) {'kernels': 16, 'assignments': 3660, 'distinct_within_profile': 537}
+10 (5, 4, 3) {'kernels': 54, 'assignments': 15978, 'distinct_within_profile': 2280}
+10 (5, 3, 3, 3) {'kernels': 168, 'assignments': 57120, 'distinct_within_profile': 1802}
+10 (4, 4, 4) {'kernels': 19, 'assignments': 7824, 'distinct_within_profile': 565}
+10 (4, 4, 3, 3) {'kernels': 198, 'assignments': 82278, 'distinct_within_profile': 2832}
+10 (4, 3, 3, 3, 3) {'kernels': 90, 'assignments': 27516, 'distinct_within_profile': 1800}
+10 (3, 3, 3, 3, 3, 3) {'kernels': 17, 'assignments': 3829, 'distinct_within_profile': 398}
+totals {'kernels': 700, 'assignments': 224928, 'distinct_within_profile': 14326}

@@ -1,0 +1,2 @@
+literal 6-element permutation audit [1, 14, 31, 14, 1]
+all real by exact square-free root count width=3 height=8 samples=300 seed=20261130 seconds=0.63

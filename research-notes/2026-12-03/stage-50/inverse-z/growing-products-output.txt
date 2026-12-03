@@ -1,0 +1,4 @@
+(('Klein', 4, 97),) closest location (summands, rank, index): (40, 40, 20)
+(('Klein', 4, 97), ('projective', 5, 9), ('uniform', 2, 97)) closest location (summands, rank, index): (4, 4, 2)
+(('projective', 4, 97), ('uniform', 3, 23)) closest location (summands, rank, index): (40, 40, 20)
+Growing-rank exact rows checked: 342

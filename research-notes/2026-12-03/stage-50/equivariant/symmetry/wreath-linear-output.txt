@@ -1,0 +1,6 @@
+parallel pairs 7 rank 12 one-dimensional projections 144
+parallel pairs 8 rank 14 one-dimensional projections 196
+parallel pairs 10 rank 18 one-dimensional projections 324
+parallel pairs 12 rank 22 one-dimensional projections 484
+parallel pairs 14 rank 26 one-dimensional projections 676
+parallel pairs 16 rank 30 one-dimensional projections 900

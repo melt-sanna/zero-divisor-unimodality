@@ -1,0 +1,1 @@
+local-complement column identities at every vertex of four graphs: 32

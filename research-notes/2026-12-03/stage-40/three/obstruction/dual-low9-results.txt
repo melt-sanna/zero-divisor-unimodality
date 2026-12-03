@@ -1,0 +1,5 @@
+dual vs direct full equal-cut histograms, all even connected subsets of 3x3 105
+perimeter-22 anchored catalogs 50 50 spanning-p26 fixed top side, counts by Ferrers multiplicity {2: 4}
+energy16 pair, cut length / dual cycles through this length / equal bonds 5 255 {5: 1}
+energy16 pair, cut length / dual cycles through this length / equal bonds 4 134 {4: 1}
+energy16 pair, cut length / dual cycles through this length / equal bonds 7 839 {7: 2}

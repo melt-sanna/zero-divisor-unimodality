@@ -1,0 +1,3 @@
+20 full face shapes 17960 conditional mean nonunimodal 0 non-logconcave 0
+22 full face shapes 36380 conditional mean nonunimodal 0 non-logconcave 0
+24 full face shapes 71625 conditional mean nonunimodal 0 non-logconcave 0

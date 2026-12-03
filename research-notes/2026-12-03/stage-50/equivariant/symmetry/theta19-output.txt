@@ -1,0 +1,1 @@
+Theta lengths (1,2,18), rank 19: 770 irreducibles, 90 one-step comparisons, all multiplicities nonnegative integers.

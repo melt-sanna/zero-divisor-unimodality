@@ -1,0 +1,2 @@
+Selected-block witness 2 ((1,), (), (1,)) (2, 2) -1 first genuine n 3 target ((2,), (), (1,)) total 39
+Every n with n*s>r certified: b,s,r 3 2 5 support cutoff 8 nontrivial stored multiplicity checks 34332

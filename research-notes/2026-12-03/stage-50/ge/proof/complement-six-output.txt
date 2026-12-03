@@ -1,0 +1,3 @@
+six ports: 15 matchings, 120 symmetric joint coordinates
+verified 13 representatives, 6165 distinct relabelings, 60 generator actions, 780 exact componentwise certificates
+all 45 one-cap triangle tests included; every initial matching allowed

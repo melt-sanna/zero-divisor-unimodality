@@ -1,0 +1,1 @@
+Two independent universal inverse-Z recurrences agree on 4095 flag words, ranks 1..12.

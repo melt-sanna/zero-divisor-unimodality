@@ -1,0 +1,107 @@
+1  1 4 unique 2
+DONE 1 4 2
+2 r1.0 0 5 unique 4
+2 r1.1 0 5 unique 5
+2 inf1 0 5 unique 5
+2  2 5 unique 7
+DONE 2 20 7
+3 s1 0 28 unique 11
+3 r1.0 1 11 unique 17
+3 r1.1 1 11 unique 18
+3 inf1 1 11 unique 18
+3  3 5 unique 20
+DONE 3 66 20
+4 r1.0,r1.0 0 6 unique 5
+4 r1.0,r1.1 0 25 unique 22
+4 r1.0,inf1 0 25 unique 26
+4 r1.1,r1.1 0 6 unique 27
+4 r1.1,inf1 0 25 unique 27
+4 inf1,inf1 0 6 unique 27
+4 r2.0 0 16 unique 34
+4 r2.1 0 16 unique 35
+4 r2.2 0 25 unique 35
+4 r2.3 0 9 unique 39
+4 inf2 0 16 unique 39
+4 s1 1 43 unique 52
+4 r1.0 2 12 unique 58
+4 r1.1 2 12 unique 59
+4 inf1 2 12 unique 59
+4  4 5 unique 61
+DONE 4 259 61
+5 s1,r1.0 0 68 unique 47
+5 s1,r1.1 0 68 unique 63
+5 s1,inf1 0 68 unique 63
+5 s2 0 160 unique 91
+5 r1.0,r1.0 1 12 unique 98
+5 r1.0,r1.1 1 37 unique 117
+5 r1.0,inf1 1 37 unique 121
+5 r1.1,r1.1 1 12 unique 122
+5 r1.1,inf1 1 37 unique 122
+5 inf1,inf1 1 12 unique 122
+5 r2.0 1 25 unique 131
+5 r2.1 1 25 unique 132
+5 r2.2 1 37 unique 132
+5 r2.3 1 15 unique 137
+5 inf2 1 25 unique 137
+5 s1 2 44 unique 150
+5 r1.0 3 12 unique 156
+5 r1.1 3 12 unique 157
+5 inf1 3 12 unique 157
+5  5 5 unique 159
+DONE 5 723 159
+6 s1,s1 0 85 unique 40
+6 r1.0,r1.0,r1.0 0 6 unique 45
+6 r1.0,r1.0,r1.1 0 30 unique 74
+6 r1.0,r1.0,inf1 0 30 unique 82
+6 r1.0,r1.1,r1.1 0 30 unique 94
+6 r1.0,r1.1,inf1 0 125 unique 130
+6 r1.0,inf1,inf1 0 30 unique 130
+6 r1.0,r2.0 0 29 unique 148
+6 r1.0,r2.1 0 80 unique 203
+6 r1.0,r2.2 0 30 unique 203
+6 r1.0,r2.3 0 45 unique 225
+6 r1.0,inf2 0 80 unique 234
+6 r1.1,r1.1,r1.1 0 6 unique 234
+6 r1.1,r1.1,inf1 0 30 unique 234
+6 r1.1,inf1,inf1 0 30 unique 234
+6 r1.1,r2.0 0 80 unique 247
+6 r1.1,r2.1 0 29 unique 249
+6 r1.1,r2.2 0 30 unique 249
+6 r1.1,r2.3 0 45 unique 255
+6 r1.1,inf2 0 80 unique 255
+6 inf1,inf1,inf1 0 6 unique 255
+6 inf1,r2.0 0 80 unique 255
+6 inf1,r2.1 0 80 unique 255
+6 inf1,r2.2 0 125 unique 255
+6 inf1,r2.3 0 45 unique 255
+6 inf1,inf2 0 29 unique 255
+6 r3.0 0 44 unique 271
+6 r3.1 0 45 unique 271
+6 r3.2 0 80 unique 271
+6 r3.3 0 17 unique 278
+6 r3.4 0 80 unique 278
+6 r3.5 0 17 unique 278
+6 r3.6 0 45 unique 278
+6 r3.7 0 44 unique 279
+6 inf3 0 44 unique 279
+6 s1,r1.0 1 89 unique 330
+6 s1,r1.1 1 89 unique 346
+6 s1,inf1 1 89 unique 346
+6 s2 1 193 unique 375
+6 r1.0,r1.0 2 13 unique 382
+6 r1.0,r1.1 2 38 unique 401
+6 r1.0,inf1 2 38 unique 405
+6 r1.1,r1.1 2 13 unique 406
+6 r1.1,inf1 2 38 unique 406
+6 inf1,inf1 2 13 unique 406
+6 r2.0 2 26 unique 415
+6 r2.1 2 26 unique 416
+6 r2.2 2 38 unique 416
+6 r2.3 2 16 unique 421
+6 inf2 2 26 unique 421
+6 s1 3 44 unique 434
+6 r1.0 4 12 unique 440
+6 r1.1 4 12 unique 441
+6 inf1 4 12 unique 441
+6  6 5 unique 443
+DONE 6 2541 443

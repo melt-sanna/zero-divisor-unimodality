@@ -1,0 +1,1 @@
+Negative weighted simple examples, as (ID,n,connected,nonbases,trivial multiplicity): [(31, 4, False, 0, 0), (151, 6, False, 6, -1), (1195, 8, False, 34, -1)]

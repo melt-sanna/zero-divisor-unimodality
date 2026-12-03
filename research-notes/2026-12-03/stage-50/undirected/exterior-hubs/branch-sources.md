@@ -1,0 +1,14 @@
+# Circuit-partition unimodality: literature scope check
+
+Search checked 2026-12-02. Focused web searches for circuit-partition unimodality, counterexamples, 2025–2026 preprints, and the ABS conjecture located no verified explicit counterexample to Conjecture 58. This is a search result, not a proof of novelty or exhaustive citation coverage.
+
+1. **Original statement.** Arratia, Bollobás, Sorkin, [The Interlace Polynomial of a Graph](https://arxiv.org/pdf/math/0209045), p. 20, Conjecture 58, explicitly includes weakly Eulerian *graphs or digraphs* and counts partitions into k circuits. This is distinct from their Conjecture 57 on coefficients of q(G;x). Compare definitions of circuit partitions and labelled edges before asserting applicability to any candidate.
+
+2. **Critical scope correction.** Danielsen and Parker, [Interlace Polynomials: Enumeration, Unimodality, and Connections to Codes](https://arxiv.org/pdf/0804.2576), §4, disprove coefficient unimodality of the unshifted interlace polynomial q on arbitrary graphs; their first ten-vertex example has coefficients (2,7,6,7,4,3,2,1). This is not automatically a counterexample to ABS 58. For an interlace graph of a directed 2-in/2-out Euler circuit the circuit-counting polynomial is x q(1+x), not q(x); an arbitrary graph also requires a verified circle representation. See [interlace/Martin exposition](https://liacs.leidenuniv.nl/~hoogeboomhj/praatjes/pivots/chap_interlace_tutte_martin.pdf), §3.3. Neither this variable change nor circle-graph realizability may be skipped.
+
+3. **Previously listed 2026 preprints removed.** Two Hexagon preprints had been listed as possible recurrence leads. Targeted title/author searches did not identify verified arXiv versions; Hexagon identifiers are not arXiv identifiers. They are omitted rather than relabeled with unverified links. For a verified primary source on directed circuit partition identities, see Arratia, Bollobás and Sorkin, [The interlace polynomial of a graph](https://arxiv.org/abs/math/0209045).
+
+5. **Undirected distinction.** Traldi, [On the interlace polynomials](https://arxiv.org/abs/1008.0091), develops a multivariate generating function for undirected circuit partitions of 4-regular graphs. Three local pairings, not merely two directed bijections, are needed for undirected 4-regular vertices. This is a possible formalization/verification route, not evidence of a counterexample or of arbitrary high-degree hub realizability.
+
+No specific recent erratum, random-permutation product theorem, or two-species competing-phase counterexample was identified in these focused searches. Do not promote lack of a hit to a claim that no such work exists. For a proposed witness, demonstrate all finite graph edges and local pairings explicitly, exact integer coefficients, and a strict adjacent valley; genus distribution or weighted phase behavior alone is insufficient.
+

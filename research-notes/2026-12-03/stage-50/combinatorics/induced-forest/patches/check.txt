@@ -1,0 +1,1 @@
+81 distinct ordered pairs of operations verified by exhaustive vertex subsets; all boundary scores agree.

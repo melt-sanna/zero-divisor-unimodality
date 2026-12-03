@@ -1,0 +1,1 @@
+pure 2+2+2 quotient presentations modulo swaps; sizes 1 or 4; total size >=14 308

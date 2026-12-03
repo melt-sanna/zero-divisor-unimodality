@@ -1,0 +1,4 @@
+n 19 nonautomatic adjacent tensor differences 240 irreducible multiplicities 117600
+n 20 nonautomatic adjacent tensor differences 285 irreducible multiplicities 178695
+n 21 nonautomatic adjacent tensor differences 330 irreducible multiplicities 261360
+n 22 nonautomatic adjacent tensor differences 385 irreducible multiplicities 385770

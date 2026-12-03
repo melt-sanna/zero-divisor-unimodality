@@ -1,0 +1,17 @@
+n 2 nonautomatic adjacent tensor differences 0 irreducible multiplicities 0
+n 3 nonautomatic adjacent tensor differences 0 irreducible multiplicities 0
+n 4 nonautomatic adjacent tensor differences 1 irreducible multiplicities 5
+n 5 nonautomatic adjacent tensor differences 2 irreducible multiplicities 14
+n 6 nonautomatic adjacent tensor differences 5 irreducible multiplicities 55
+n 7 nonautomatic adjacent tensor differences 8 irreducible multiplicities 120
+n 8 nonautomatic adjacent tensor differences 14 irreducible multiplicities 308
+n 9 nonautomatic adjacent tensor differences 20 irreducible multiplicities 600
+n 10 nonautomatic adjacent tensor differences 30 irreducible multiplicities 1260
+n 11 nonautomatic adjacent tensor differences 40 irreducible multiplicities 2240
+n 12 nonautomatic adjacent tensor differences 55 irreducible multiplicities 4235
+n 13 nonautomatic adjacent tensor differences 70 irreducible multiplicities 7070
+n 14 nonautomatic adjacent tensor differences 91 irreducible multiplicities 12285
+n 15 nonautomatic adjacent tensor differences 112 irreducible multiplicities 19712
+n 16 nonautomatic adjacent tensor differences 140 irreducible multiplicities 32340
+n 17 nonautomatic adjacent tensor differences 168 irreducible multiplicities 49896
+n 18 nonautomatic adjacent tensor differences 204 irreducible multiplicities 78540

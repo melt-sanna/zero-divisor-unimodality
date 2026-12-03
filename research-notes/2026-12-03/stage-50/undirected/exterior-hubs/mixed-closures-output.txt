@@ -1,0 +1,5 @@
+default closed graph [0, 4096, 24576, 67584, 112640, 126720, 101376, 59136, 25344, 7920, 1760, 264, 24, 1] systems 531441
+shift 2 cross graph [0, 212672, 222016, 81216, 14124, 1348, 65] systems 531441
+formal mixture degrees 2,3,4 [271168, 216384, 239404] evaluations {-4: -27392, -1: -59033, 1: 1594323, 2: 69345280} v2 at 2 13 boundary switch distance 9
+shift 3 cross graph [0, 225736, 224176, 72194, 8980, 355] systems 531441
+formal mixture degrees 2,3,4 [273328, 207362, 234260] evaluations {-4: -33952, -1: -65131, 1: 1594323, 2: 69189632} v2 at 2 14 boundary switch distance 8

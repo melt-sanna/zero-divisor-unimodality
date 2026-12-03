@@ -1,0 +1,10 @@
+slab pair word [(0, 1), (1, 2), (2, 3), (0, 1), (1, 2), (2, 3), (0, 1)] number of ordinary settings 2187
+reachable matchings by through count Counter({2: 72, 4: 24, 0: 9})
+36 fixed exteriors: min balanced-through fraction 1/2 min rank-zero/through ratio 1/8
+worst balanced row ((0, 1), (0, 1), 320, 160, 40)
+worst absorbing row ((0, 1), (0, 1), 320, 160, 40)
+slabs 1 max bias 9/106 min A/through 127/212
+slabs 2 max bias 81/11864 min A/through 6847/5932
+slabs 5 max bias 59049/16604297728 min A/through 367654565/129721076
+slabs 10 max bias 3486784401/290760613031424032768 min A/through 12498927089425199/2218327430964844
+four-gate reset [(0, 1), (2, 3), (0, 2), (1, 3)] all 36 caps passed {(True, False): (20, 12, 12), (True, True): (16, 8, 8), (False, False): (22, 22, 22), (False, True): (20, 12, 12)}

@@ -1,0 +1,2 @@
+Binary chart examples lifted to finite-field extensions: strict rows 144
+Closest sampled location (field, kernel dimension, base type, index): (256, 16, (12, 8, 4), 14)

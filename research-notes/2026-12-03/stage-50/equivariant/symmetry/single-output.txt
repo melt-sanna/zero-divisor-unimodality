@@ -1,0 +1,1 @@
+All product-group checks passed on 140 single-hyperplane matroids.

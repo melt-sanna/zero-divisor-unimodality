@@ -1,0 +1,3 @@
+3 3 all ideals have a common compatible district with a boundary stripe
+6 39 all ideals have a common compatible district with a boundary stripe
+3 by 3: stripe orientation distance 3 reachable states 10

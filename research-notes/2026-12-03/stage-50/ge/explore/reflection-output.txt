@@ -1,0 +1,4 @@
+r 1 states 1 min 3C-2A entry 1 at (np.int64(0), np.int64(0)) min diagonal ratio 1 min eig 1.0
+r 3 states 3 min 3C-2A entry -4 at (np.int64(0), np.int64(2)) min diagonal ratio 1 min eig 1.5147186257614287
+r 5 states 15 min 3C-2A entry -48 at (np.int64(0), np.int64(12)) min diagonal ratio 1 min eig -147.5174043818166
+r 7 states 105 min 3C-2A entry -352 at (np.int64(0), np.int64(27)) min diagonal ratio 1 min eig -6971.263454819756

@@ -1,0 +1,2 @@
+Direct fixed-flat checks 744
+d 5 all h >= 5 r=2.. 9 grids 192 irreducible gap checks 8965600

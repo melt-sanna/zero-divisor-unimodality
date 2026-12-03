@@ -1,0 +1,5 @@
+(2, 2, 2) verified 30 group elements by fixed-flat recurrence
+(3, 3, 3) verified 30 group elements by fixed-flat recurrence
+(2, 2, 3) verified 30 group elements by fixed-flat recurrence
+(1, 2, 5) verified 30 group elements by fixed-flat recurrence
+(1, 1, 2, 2, 2) verified 30 group elements by fixed-flat recurrence

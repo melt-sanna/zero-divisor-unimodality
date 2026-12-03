@@ -1,0 +1,2 @@
+n=4 labelled three-cross closures=66150, half cores=10, half signatures=8, whole histograms=58
+n=6 labelled three-cross closures=1800933750, half cores=224, half signatures=76, whole histograms=4804

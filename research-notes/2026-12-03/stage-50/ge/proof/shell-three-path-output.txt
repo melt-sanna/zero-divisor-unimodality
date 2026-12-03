@@ -1,0 +1,4 @@
+ends (0, 2) rows 2924 distinct 1171 gap floor times 1e6 22295
+ends (0, 6) rows 4096 distinct 1362 gap floor times 1e6 63676
+ends (0, 9) rows 1753 distinct 794 gap floor times 1e6 22295
+ends (6, 9) rows 2461 distinct 911 gap floor times 1e6 6929

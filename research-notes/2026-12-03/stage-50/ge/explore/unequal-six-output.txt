@@ -1,0 +1,8 @@
+connected fixed internal/cross 0 0 4 pairs 2689600 min coordinate 1/7 at [25600, 5120, 5120] strong failures 0
+connected fixed internal/cross 1 0 3 pairs 2689600 min coordinate 7/37 at [23552, 7168, 7168] strong failures 0
+connected fixed internal/cross 1 1 2 pairs 2689600 min coordinate 1/10 at [16384, 2048, 2048] strong failures 0
+connected fixed internal/cross 2 0 2 pairs 2689600 min coordinate 1/6 at [8192, 2048, 2048] strong failures 0
+simple fixed internal/cross 0 0 4 pairs 4900 min coordinate 19355/72399 at [133596, 78580, 77420] strong failures 0
+simple fixed internal/cross 1 0 3 pairs 4900 min coordinate 101/339 at [88296, 84968, 73528] strong failures 0
+simple fixed internal/cross 1 1 2 pairs 4900 min coordinate 6699/29684 at [129888, 53992, 53592] strong failures 0
+simple fixed internal/cross 2 0 2 pairs 4900 min coordinate 35/123 at [59040, 56416, 45920] strong failures 0

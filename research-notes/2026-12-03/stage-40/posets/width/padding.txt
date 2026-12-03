@@ -1,0 +1,30 @@
+seed 1 {'real_0': 27, 'real_1': 12, 'real_2': 12} seconds 1.4
+seed 2 {'real_0': 30, 'real_1': 12, 'real_2': 12} seconds 3.81
+seed 3 {'real_0': 27, 'real_1': 12, 'real_2': 12} seconds 5.17
+seed 4 {'real_0': 30, 'real_1': 11, 'real_2': 12} seconds 7.33
+seed 5 {'real_0': 45, 'real_1': 12, 'real_2': 11, 'budget_2': 1} seconds 11.03
+seed 6 {'real_0': 45, 'real_1': 12, 'real_2': 12} seconds 14.28
+seed 7 {'real_0': 45, 'real_1': 12, 'real_2': 12} seconds 16.43
+seed 8 {'real_0': 45, 'real_1': 12, 'real_2': 11} seconds 18.82
+seed 9 {'real_0': 45, 'real_1': 11, 'real_2': 12} seconds 21.51
+seed 10 {'real_0': 54, 'real_1': 12, 'real_2': 10, 'budget_2': 2} seconds 27.34
+seed 11 {'real_0': 45, 'real_1': 11, 'real_2': 12} seconds 31.67
+seed 12 {'real_0': 45, 'real_1': 11, 'real_2': 12} seconds 33.96
+seed 13 {'real_0': 60, 'real_1': 12, 'real_2': 11, 'budget_2': 1} seconds 42.06
+seed 14 {'real_0': 3, 'real_1': 9, 'real_2': 8} seconds 42.62
+seed 15 {'real_0': 60, 'real_1': 9, 'budget_1': 2, 'real_2': 11, 'budget_2': 1} seconds 48.34
+seed 16 {'real_0': 3, 'real_1': 8, 'real_2': 11} seconds 49.06
+seed 17 {'real_0': 59, 'budget_0': 4, 'real_1': 11, 'budget_1': 1, 'real_2': 12} seconds 62.23
+seed 18 {'real_0': 3, 'real_1': 8, 'real_2': 10} seconds 62.88
+seed 19 {'real_0': 3, 'real_1': 7, 'real_2': 12} seconds 63.52
+seed 20 {'real_0': 63, 'real_1': 12, 'real_2': 12} seconds 71.71
+seed 21 {'real_0': 3, 'real_1': 9, 'real_2': 12} seconds 72.59
+seed 22 {'real_0': 3, 'real_1': 9, 'real_2': 11} seconds 74.36
+seed 23 {'real_0': 3, 'real_1': 11, 'real_2': 11} seconds 75.93
+seed 24 {'real_0': 3, 'real_1': 9, 'real_2': 11} seconds 76.85
+seed 25 {'real_0': 3, 'real_1': 8, 'real_2': 10} seconds 77.53
+seed 26 {'real_0': 3, 'real_1': 11, 'real_2': 9, 'budget_2': 1} seconds 79.41
+seed 27 {'real_0': 3, 'real_1': 9, 'real_2': 12} seconds 80.35
+seed 28 {'real_0': 3, 'real_1': 11, 'budget_1': 1, 'real_2': 9, 'budget_2': 2} seconds 84.31
+seed 29 {'real_0': 3, 'real_1': 7, 'real_2': 9, 'budget_2': 1} seconds 86.61
+total {'real_0': 764, 'real_1': 300, 'real_2': 321, 'budget_2': 9, 'budget_1': 4, 'budget_0': 4} sizes 31 48

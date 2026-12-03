@@ -1,0 +1,3 @@
+Independent convolution agrees for all 24 double-Klein truncations.
+Three-factor rank truncations tested: 1170
+Smallest observed adjacent ratio: (Fraction(70544400093433764, 70544399562229849), (0, 0, 0), 2, 1)

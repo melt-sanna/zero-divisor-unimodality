@@ -1,0 +1,7 @@
+rank 1 grid 1 nonzero Newton coefficients [1]
+rank 2 grid 3 nonzero Newton coefficients [2, 1]
+rank 3 grid 15 nonzero Newton coefficients [5, 12, 5]
+rank 4 grid 105 nonzero Newton coefficients [14, 55, 9]
+rank 5 grid 945 nonzero Newton coefficients [42, 273, 273, 42]
+rank 6 grid 10395 nonzero Newton coefficients [132, 1428, 1428, 90]
+rank 7 grid 135135 nonzero Newton coefficients [429, 7752, 7752, 7752, 429]

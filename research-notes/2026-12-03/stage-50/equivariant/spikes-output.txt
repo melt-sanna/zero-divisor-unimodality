@@ -1,0 +1,8 @@
+Legs 3 even-flip group (tests, zero) (10, 0) weight-code orbits 5
+Legs 4 even-flip group (tests, zero) (52, 0) weight-code orbits 9
+Legs 5 even-flip group (tests, zero) (108, 0) weight-code orbits 12
+Legs 6 even-flip group (tests, zero) (333, 0) weight-code orbits 21
+Legs 7 even-flip group (tests, zero) (660, 2) weight-code orbits 30
+Legs 8 even-flip group (tests, zero) (1600, 11) weight-code orbits 51
+Legs 9 even-flip group (tests, zero) (3000, 48) weight-code orbits 76
+Legs 10 even-flip group (tests, zero) (6275, 158) weight-code orbits 127

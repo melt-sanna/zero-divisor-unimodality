@@ -1,0 +1,6 @@
+('pq', 'pq') [{0: 1, 2: 1}, {1: 2, 2: 2}, {1: 2}] unweighted [2, 4, 2]
+('sspq', 'pq') [{0: 1, 1: 1, 2: 1, 3: 1}, {1: 2, 2: 4, 3: 2}, {1: 2, 2: 2}] unweighted [4, 8, 4]
+('spsq', 'pq') [{0: 1, 1: 1, 2: 3, 3: 1}, {1: 2, 2: 4, 3: 4}, {1: 2, 2: 2, 3: 2}] unweighted [6, 10, 6]
+('sqpst', 'qpt') [{0: 1, 1: 1, 2: 7, 3: 5, 4: 2}, {1: 3, 2: 9, 3: 11, 4: 5}, {1: 3, 2: 3, 3: 7, 4: 3}] unweighted [16, 28, 16]
+('prqs', 'qrsp') [{0: 1, 2: 6, 3: 6, 4: 3}, {1: 4, 2: 4, 3: 6, 4: 2}, {1: 4, 2: 8, 3: 10, 4: 6}] unweighted [16, 16, 28]
+gadget vertices 15 min internal edge cut 3 Hamilton paths between terminals 0

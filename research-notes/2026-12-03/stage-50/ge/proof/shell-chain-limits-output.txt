@@ -1,0 +1,6 @@
+ends (0, 1) chain length 2 least normalized coordinate 11/50 convex weight of the first normalized point 1/2
+ends (0, 2) chain length 9 least normalized coordinate 164/747 convex weight of the first normalized point 119/249
+ends (0, 6) chain length 27 least normalized coordinate 443/2014 convex weight of the first normalized point 959/2014
+ends (0, 9) chain length 9 least normalized coordinate 164/747 convex weight of the first normalized point 119/249
+ends (6, 7) chain length 1 least normalized coordinate 3/14 convex weight of the first normalized point 1/2
+ends (6, 9) chain length 6 least normalized coordinate 9/41 convex weight of the first normalized point 1/2

@@ -1,0 +1,5 @@
+rank 4, size 12, stressed sizes [11], 136 flats: [45, 144, 198, 144, 45]
+rank 4, size 10, stressed sizes [7, 5], 134 flats: [60, 195, 230, 195, 60]
+rank 6, size 9, stressed sizes [8], 328 flats: [35, 195, 440, 560, 440, 195, 35]
+rank 6, size 9, stressed sizes [7, 6], 358 flats: [49, 274, 621, 741, 621, 274, 49]
+rank 5, size 10, stressed sizes [8, 5], 314 flats: [90, 395, 655, 655, 395, 90]

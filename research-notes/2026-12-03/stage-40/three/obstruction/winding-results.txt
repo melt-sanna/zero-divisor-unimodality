@@ -1,0 +1,3 @@
+n 6 states 5058 pairs_with_swap [(1, 18), (2, 1536), (3, 3504)] no_swap_state_replays {} minimum_witness_masks (1, (381775, 16395440, 68702699520))
+n 9 states 13623 pairs_with_swap [(2, 1916), (3, 11707)] no_swap_state_replays {} minimum_witness_masks (2, (68887248895, 63032733709893632, 2417851576196455752269824))
+n 12 states 13671 pairs_with_swap [(2, 1337), (3, 12334)] no_swap_state_replays {} minimum_witness_masks (2, (281474976710655, 79228162514264056118567239680, 22300745198530543913373204008310767962030080))

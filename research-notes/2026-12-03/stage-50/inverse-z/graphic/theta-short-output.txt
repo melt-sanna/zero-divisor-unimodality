@@ -1,0 +1,4 @@
+upper interior [(36, 4), (15, 1)]
+even neighbor [(7, 98), (4, 4)]
+even center [(3, 6), (2, 2)]
+odd center [(3, 7), (2, 1)]

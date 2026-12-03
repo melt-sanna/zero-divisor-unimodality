@@ -1,0 +1,5 @@
+PASS 1 distinct exterior tables 2 ordered pairs 4 positive tight 0
+PASS 2 distinct exterior tables 6 ordered pairs 36 positive tight 4
+PASS 3 distinct exterior tables 23 ordered pairs 529 positive tight 72
+FAIL 4 routing permutations (1, 2, 3, 4, 0) (1, 4, 0, 2, 3) BC 52 AB+AC 44
+FAIL 5 routing permutations (0, 2, 3, 4, 5, 1) (1, 2, 5, 0, 3, 4) BC 104 AB+AC 88

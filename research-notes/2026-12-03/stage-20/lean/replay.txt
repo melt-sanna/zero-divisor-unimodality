@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Build completed successfully (290 jobs).
+'Scalar128.strict_failure' depends on axioms: [propext,
+ counts._native.native_decide.ax_1_1,
+ instCommRingE._native.native_decide.ax_1,
+ instCommRingE._native.native_decide.ax_2,
+ instCommRingE._native.native_decide.ax_3,
+ instCommRingE._native.native_decide.ax_4,
+ instCommRingE._native.native_decide.ax_5,
+ instCommRingE._native.native_decide.ax_6,
+ instCommRingE._native.native_decide.ax_7,
+ ringListing._native.native_decide.ax_1,
+ ringListing._native.native_decide.ax_2]
+lean exit code 0

@@ -1,0 +1,14 @@
+two 4-cycles joined by one bridge; 6561 full settings
+0 [32, 1440, 3344, 1584]
+1 [2, 48, 70, 40]
+2 [0, 0, 1, 0]
+ordinary [34, 1488, 3415, 1624]
+oriented [36, 1536, 3488, 1664]
+cubic discriminants: {0: 3806186700800, 1: -4483520, 'ordinary': 3971563518536, 'oriented': 4152311414784}
+two 6-cycles joined by one bridge; 531441 full settings
+0 [104, 11208, 102336, 232128, 153808, 30400]
+1 [2, 120, 480, 286, 408, 160]
+2 [0, 0, 0, 1, 0, 0]
+ordinary [106, 11328, 102816, 232415, 154216, 30560]
+oriented [108, 11448, 103296, 232704, 154624, 30720]
+strict h=1 valley at t=3: [480, 286, 408]

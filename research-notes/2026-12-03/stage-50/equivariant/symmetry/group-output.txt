@@ -1,0 +1,4 @@
+Fano |G| 168 classes 6 rank 3 identity [8, 14, 14, 8] distinct k=1 tests 2
+affine cube |G| 1344 classes 11 rank 4 identity [21, 64, 84, 64, 21] distinct k=1 tests 4
+Vamos |G| 64 classes 25 rank 4 identity [30, 100, 120, 100, 30] distinct k=1 tests 4
+4-leg spike |G| 384 classes 20 rank 4 identity [29, 96, 116, 96, 29] distinct k=1 tests 4

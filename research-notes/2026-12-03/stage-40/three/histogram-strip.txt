@@ -1,0 +1,6 @@
+all admissible height profiles with >=2 free rows through 6 [((3, 'disjoint stripe'), 1), ((6, 'disjoint stripe'), 432), ((6, 'misses stripe'), 66), ((6, 'one-row repair'), 245)]
+fixed-seed paths, including repeats [((9, 'disjoint stripe'), 315), ((9, 'one-row repair'), 164), ((12, 'disjoint stripe'), 328), ((12, 'one-row repair'), 151), ((15, 'disjoint stripe'), 330), ((15, 'one-row repair'), 149), ((21, 'disjoint stripe'), 346), ((21, 'one-row repair'), 133)]
+symmetric deep notch 15 one-row repair checked
+symmetric deep notch 27 one-row repair checked
+symmetric deep notch 45 one-row repair checked
+symmetric deep notch 75 one-row repair checked

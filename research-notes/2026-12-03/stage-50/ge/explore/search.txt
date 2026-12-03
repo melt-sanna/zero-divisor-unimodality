@@ -1,0 +1,6 @@
+n 8 maximum normalized asymmetry 0.9928457347444581 cumulative site candidates 44896
+n 9 maximum normalized asymmetry 0.9887995338523845 cumulative site candidates 95953
+n 10 maximum normalized asymmetry 0.9937642910765389 cumulative site candidates 156953
+n 11 maximum normalized asymmetry 0.9907069555207962 cumulative site candidates 224724
+strongest candidate (0.9937642910765389, [(0, 3), (0, 9), (0, 6), (1, 6), (1, 3), (1, 9), (1, 2), (2, 5), (2, 9), (2, 6), (3, 4), (3, 8), (4, 8), (4, 7), (5, 7), (5, 9), (5, 8), (7, 8)], (0, 7, 4, 6), [[5000, 4746, 90254], [2910, 3000, 94090], [2910, 3000, 94090], [35000, 43570, 21430], [5000, 4746, 90254], [3000, 94090, 2910], [3000, 2910, 94090], [2910, 3000, 94090], [94090, 3000, 2910], [94090, 3000, 2910]])
+exact descending counts [136590571759122148706543793779019043228800000000, 134524526559392642607245314724686083720000000000, 76821815139857179144179867740439789451200000000] atanh lower certificate passed

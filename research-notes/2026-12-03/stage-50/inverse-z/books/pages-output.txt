@@ -1,0 +1,1 @@
+Checked all truncations of projective joins in the test grid: 1170

@@ -1,0 +1,3 @@
+side=3 incidence image index=3
+side=4 incidence image index=3 exchange lattice rank=26 nonunit diagonal entries=0
+side=5 incidence image index=3 exchange lattice rank=55 nonunit diagonal entries=0

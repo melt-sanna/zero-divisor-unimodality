@@ -1,0 +1,6 @@
+r 1 uniform domino C/A 1
+r 3 uniform domino C/A 5/7
+r 5 uniform domino C/A 59/99
+r 7 uniform domino C/A 10/19
+fully accepted single-half projection on four dominoes: [2, 2, 0, 0]
+r=7 outside and r<=5 lower bound inside: rational atanh comparisons passed

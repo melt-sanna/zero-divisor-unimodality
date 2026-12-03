@@ -1,0 +1,2 @@
+n=4 labelled one-cross closures=11025, half cores=8, half histograms=6, whole histograms=20
+n=6 labelled one-cross closures=108056025, half cores=65, half histograms=23, whole histograms=253

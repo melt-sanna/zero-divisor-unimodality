@@ -1,0 +1,2 @@
+Braid classes compared directly with fixed-flat flags: 43
+Signed book and tightened spike class comparisons: (68, 36)

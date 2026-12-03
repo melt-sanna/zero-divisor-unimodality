@@ -1,0 +1,3 @@
+degrees (4,) {'kernels': 2, 'assignments': 18, 'direct': 2}
+degrees (3, 3) {'kernels': 2, 'assignments': 91, 'direct': 2}
+combined {'kernels': 4, 'assignments': 109, 'direct': 4} distinct histograms 41 valleys 0

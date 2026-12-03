@@ -1,0 +1,3 @@
+single chord one rail raw (I,E,X) (q/2 + t*z + z + 1/2, -q*z/2 + t + z/2, -q/2 + t*z + 1/2) inward derivative (q**2 + 4*q*t**2 + 4*q*t - 1)/(2*q)
+single chord opposite rails raw (I,E,X) (q/2 + t*z + 1/2, q*z/2 + t + z/2, -q/2 + t*z + z + 1/2) inward derivative -(q**2 - 4*q*t**2 - 4*q*t - 1)/(2*q)
+interlaced two-chord templates: 8/8 exact derivative identities

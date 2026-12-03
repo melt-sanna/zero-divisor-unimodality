@@ -1,0 +1,4 @@
+6x6: all 12 offsets pass
+12x12: all 48 offsets pass
+18x18: all 108 offsets pass
+24x24: all 192 offsets pass

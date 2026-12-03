@@ -1,0 +1,13 @@
+  RRR complete systems=405, J degrees 1..max=[208, 164, 32, 1]
+  RBB complete systems=81, J degrees 1..max=[32, 36, 12, 1]
+  RMM complete systems=81, J degrees 1..max=[44, 32, 5]
+n=3: all labeled words=27, even-hub words=14, open settings per word=27
+  RRBB complete systems=729, J degrees 1..max=[256, 320, 132, 20, 1]
+  RBRB complete systems=729, J degrees 1..max=[288, 304, 116, 20, 1]
+  RBMM complete systems=729, J degrees 1..max=[328, 308, 86, 7]
+  MMMM complete systems=729, J degrees 1..max=[372, 296, 59, 2]
+n=4: all labeled words=81, even-hub words=41, open settings per word=81
+  RMMMM complete systems=10935, J degrees 1..max=[4816, 4596, 1372, 147, 4]
+n=5: all labeled words=243, even-hub words=122, open settings per word=243
+n=6: all labeled words=729, even-hub words=365, open settings per word=729
+Exact nonpositive-root certificates (distinct coefficient tuples)=55

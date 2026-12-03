@@ -1,0 +1,2 @@
+PG(3,2) |G| 20160 classes 14 rank 4 identity [64, 120, 140, 120, 64] distinct k=1 tests 4
+rank-three truncated PG(3,2) |G| 20160 classes 14 rank 3 identity [56, 90, 90, 56] distinct k=1 tests 2

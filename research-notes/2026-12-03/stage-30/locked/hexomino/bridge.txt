@@ -1,0 +1,6 @@
+width 1 pose 0 placements 0 search nodes 1 seconds 0.03 solution None
+width 2 pose 0 placements 192 search nodes 2 seconds 0.93 solution None
+width 3 pose 0 placements 4051 search nodes 25 seconds 4.16 solution None
+width 4 pose 0 placements 12620 search nodes 121 seconds 13.2 solution None
+width 5 pose 0 placements 22412 search nodes 200 seconds 16.42 solution None
+width 6 pose 0 placements 32282 search nodes 3001 seconds 59.5 solution UNKNOWN

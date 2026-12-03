@@ -1,0 +1,4 @@
+(0, 2) degree-multigraphs 22222 distinct rows 6833 gap lower (millionths) 14168 formal witness None
+(0, 6) degree-multigraphs 31133 distinct rows 7831 gap lower (millionths) 54067 formal witness None
+(0, 9) degree-multigraphs 12979 distinct rows 4560 gap lower (millionths) 14168 formal witness None
+(6, 9) degree-multigraphs 18155 distinct rows 5292 gap lower (millionths) 2511 formal witness None

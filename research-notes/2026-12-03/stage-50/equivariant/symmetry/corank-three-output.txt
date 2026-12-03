@@ -1,0 +1,8 @@
+dual rank-three parallel uniform 2 4 rank 5 flats 96 classes 20 gaps 6
+dual rank-three parallel uniform 2 5 rank 7 flats 674 classes 36 gaps 12
+dual rank-three parallel uniform 3 4 rank 9 flats 2770 classes 51 gaps 20
+dual rank-three parallel uniform 2 6 rank 9 flats 3444 classes 65 gaps 20
+dual Fano with k=2 copies at point 1 |G| 48 classes 10 rank 5 identity [20, 86, 147, 147, 86, 20] distinct k=1 tests 6
+dual Fano with k=3 copies at point 1 |G| 144 classes 15 rank 6 identity [27, 144, 321, 402, 321, 144, 27] distinct k=1 tests 9
+dual Fano with k=4 copies at point 1 |G| 576 classes 25 rank 7 identity [34, 216, 591, 905, 905, 591, 216, 34] distinct k=1 tests 12
+dual Fano with k=5 copies at point 1 |G| 2880 classes 35 rank 8 identity [41, 302, 978, 1824, 2194, 1824, 978, 302, 41] distinct k=1 tests 16

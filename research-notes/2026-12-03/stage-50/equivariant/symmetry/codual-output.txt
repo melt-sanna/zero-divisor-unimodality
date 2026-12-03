@@ -1,0 +1,13 @@
+[(2, 3)] rank 4 group order 48 irreps 10 one-step comparisons 4
+[(2, 4)] rank 6 group order 384 irreps 20 one-step comparisons 9
+[(2, 5)] rank 8 group order 3840 irreps 36 one-step comparisons 16
+[(2, 6)] rank 10 group order 46080 irreps 65 one-step comparisons 25
+[(3, 3)] rank 7 group order 1296 irreps 22 one-step comparisons 12
+[(3, 4)] rank 10 group order 31104 irreps 51 one-step comparisons 25
+[(4, 3)] rank 10 group order 82944 irreps 65 one-step comparisons 25
+[(1, 2), (2, 2), (3, 1)] rank 7 group order 96 irreps 30 one-step comparisons 12
+[(2, 3), (3, 1)] rank 7 group order 288 irreps 30 one-step comparisons 12
+[(1, 1), (2, 1), (6, 1)] rank 7 group order 1440 irreps 22 one-step comparisons 12
+[(1, 1), (2, 1), (9, 1)] rank 10 group order 725760 irreps 60 one-step comparisons 25
+[(1, 1), (2, 1), (12, 1)] rank 13 group order 958003200 irreps 154 one-step comparisons 42
+[(1, 1), (2, 1), (18, 1)] rank 19 group order 12804747411456000 irreps 770 one-step comparisons 90

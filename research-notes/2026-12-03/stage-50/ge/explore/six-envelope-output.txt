@@ -1,0 +1,15 @@
+labelled connected / bridgeless laws 1640 550
+bridgeless x bridgeless (0, 0, 4) hull vertices 14 min strong margin 942151/20621042
+bridgeless x bridgeless (1, 0, 3) hull vertices 18 min strong margin 803791/26399044
+bridgeless x bridgeless (1, 1, 2) hull vertices 6 min strong margin 34390186/1395097201
+bridgeless x bridgeless (2, 0, 2) hull vertices 6 min strong margin 61/11664
+connected x bridgeless (0, 0, 4) hull vertices 5 min strong margin 1175216/49070025
+connected x bridgeless (1, 0, 3) hull vertices 6 min strong margin 9481/419904
+connected x bridgeless (1, 1, 2) hull vertices 5 min strong margin -3/2209
+connected x bridgeless (2, 0, 2) hull vertices 6 min strong margin 61/11664
+connected x bridgeless (0, 1, 3) hull vertices 3 min strong margin -73711/1827904
+connected x bridgeless (0, 2, 2) hull vertices 3 min strong margin -11/144
+connected x connected (0, 0, 4) hull vertices 3 min strong margin -1781/62500
+connected x connected (1, 0, 3) hull vertices 3 min strong margin -71/1369
+connected x connected (1, 1, 2) hull vertices 3 min strong margin -2/45
+connected x connected (2, 0, 2) hull vertices 3 min strong margin -11/144

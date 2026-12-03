@@ -1,0 +1,2 @@
+All equal-size pairs of subsets per case: [2, 6, 20, 70, 252, 70]
+Exact probability/minor identities confirmed: 420

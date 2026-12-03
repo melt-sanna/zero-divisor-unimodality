@@ -1,0 +1,3 @@
+vertices 4 edges 6 incomparable overlapping root pairs 30 strict polynomial differences 30
+vertices 5 edges 8 incomparable overlapping root pairs 195 strict polynomial differences 182
+vertices 6 edges 9 incomparable overlapping root pairs 1050 strict polynomial differences 1007

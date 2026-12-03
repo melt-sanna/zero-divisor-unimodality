@@ -1,0 +1,17 @@
+ranks 1 representatives 1 distinct cumulative W 1 seconds 0.0
+ranks 2 representatives 2 distinct cumulative W 3 seconds 0.0
+ranks 3 representatives 4 distinct cumulative W 7 seconds 0.0
+ranks 4 representatives 10 distinct cumulative W 17 seconds 0.01
+ranks 5 representatives 25 distinct cumulative W 41 seconds 0.01
+ranks 6 representatives 70 distinct cumulative W 111 seconds 0.01
+ranks 7 representatives 196 distinct cumulative W 307 seconds 0.02
+ranks 8 representatives 574 distinct cumulative W 878 seconds 0.04
+ranks 9 representatives 1681 distinct cumulative W 2552 seconds 0.13
+ranks 10 representatives 5002 distinct cumulative W 7547 seconds 0.51
+ranks 11 representatives 14884 distinct cumulative W 22427 seconds 1.7
+ranks 12 representatives 44530 distinct cumulative W 66951 seconds 5.58
+sample ranks 16 samples 40 all real seconds 5.59
+sample ranks 24 samples 40 all real seconds 5.6
+sample ranks 32 samples 40 all real seconds 5.63
+sample ranks 48 samples 40 all real seconds 5.72
+sample ranks 64 samples 40 all real seconds 5.95

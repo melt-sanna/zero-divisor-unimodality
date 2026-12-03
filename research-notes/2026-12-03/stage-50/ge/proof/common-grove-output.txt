@@ -1,0 +1,4 @@
+84 labeled fixed-seed graphs: all singleton and routing identities exact
+n 4 signature [24, 20, 16] common 16
+n 5 signature [52, 68, 44] common 44
+n 6 signature [136, 88, 104] common 88

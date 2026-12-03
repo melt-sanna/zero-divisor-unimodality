@@ -1,0 +1,4 @@
+Spanning invariant ground sets / available orbit unions: 456 / 512
+Irrep tests with negative third contribution / zero final gap: 8 / 16
+Largest ground set with a negative third contribution: (5, [(1, 0), (0, 1)], (2, 2), [0, 1, -1, 0])
+Additional independent character rows checked directly from flags: 45

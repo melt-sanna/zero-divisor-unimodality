@@ -1,0 +1,2 @@
+Constructed families boxes: 448 not strictly log-concave: 0
+Packing outer bounds boxes: 448 not strictly log-concave: 0

@@ -1,0 +1,6 @@
+('small-same',) count 3 representative (0, 1) rational gap lower bounds (rounded down to 1e-6) switch, wire 6929 124529
+('small-distinct',) count 12 representative (0, 2) rational gap lower bounds (rounded down to 1e-6) switch, wire 52306 79012
+('small', 3) count 18 representative (0, 6) rational gap lower bounds (rounded down to 1e-6) switch, wire 85733 89250
+('small', 4) count 6 representative (0, 9) rational gap lower bounds (rounded down to 1e-6) switch, wire 52306 79012
+(3, 3) count 3 representative (6, 7) rational gap lower bounds (rounded down to 1e-6) switch, wire -22381 -22381
+(3, 4) count 3 representative (6, 9) rational gap lower bounds (rounded down to 1e-6) switch, wire 23218 40560

@@ -1,0 +1,2 @@
+triangle parameters checked by all local bijections: 67
+4-vertex circuit coefficients, degree 0 first: [0, 4, 7, 4, 1]

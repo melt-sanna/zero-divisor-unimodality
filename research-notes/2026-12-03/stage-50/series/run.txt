@@ -1,0 +1,12 @@
+edges 2 distinct terminal states 2
+edges 3 distinct terminal states 4
+edges 4 distinct terminal states 10
+edges 5 distinct terminal states 24
+edges 6 distinct terminal states 66
+edges 7 distinct terminal states 180
+edges 8 distinct terminal states 522
+edges 9 distinct terminal states 1526
+edges 10 distinct terminal states 4608
+seed 58127 checks 36942 max_edges_seen 96 resampled 3055
+highest adjacent product / center squared 1203/400 3.0075
+centered triple [1203, 20, 1] network,index,edges ('p(s(p(e,e),s(p(e,e),s(p(e,e),s(p(e,e),p(e,e))))),s(p(e,e),s(p(e,e),s(p(e,e),s(p(e,e),p(e,e))))))', 10, 20)

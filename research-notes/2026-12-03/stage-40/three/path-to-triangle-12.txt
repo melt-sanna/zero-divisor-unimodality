@@ -1,0 +1,1 @@
+auxiliary one-move test passed 100 graphs 101 path partitions

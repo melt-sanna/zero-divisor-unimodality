@@ -1,0 +1,9 @@
+11 (4,) {'kernels': 2, 'assignments': 16, 'max_ten': 16}
+11 (3, 3) {'kernels': 2, 'assignments': 73, 'max_ten': 73}
+11 total {'kernels': 4, 'assignments': 89, 'max_ten': 89} distinct target histograms 33 valleys 0 direct enumeration checks 2
+12 (6,) {'kernels': 5, 'assignments': 140, 'max_ten': 140}
+12 (5, 3) {'kernels': 5, 'assignments': 408, 'max_ten': 406, 'more_than_ten': 2}
+12 (4, 4) {'kernels': 5, 'assignments': 582, 'max_ten': 574, 'more_than_ten': 8}
+12 (4, 3, 3) {'kernels': 9, 'assignments': 1682, 'max_ten': 1675, 'more_than_ten': 7}
+12 (3, 3, 3, 3) {'kernels': 5, 'assignments': 1358, 'max_ten': 1358}
+12 total {'kernels': 29, 'assignments': 4170, 'max_ten': 4153, 'more_than_ten': 17} distinct target histograms 351 valleys 0 direct enumeration checks 8

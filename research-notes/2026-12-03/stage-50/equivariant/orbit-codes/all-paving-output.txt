@@ -1,0 +1,15 @@
+[(3, 5)] tested ranks with nonuniform orbits 6 nonuniform families 6 positive-product baseline zeros 7 activated 0
+[(4, 4)] tested ranks with nonuniform orbits 7 nonuniform families 7 positive-product baseline zeros 42 activated 0
+[(5, 3)] tested ranks with nonuniform orbits 6 nonuniform families 6 positive-product baseline zeros 23 activated 0
+[(2, 7)] tested ranks with nonuniform orbits 5 nonuniform families 5 positive-product baseline zeros 49 activated 0
+[(2, 3), (3, 2)] tested ranks with nonuniform orbits 7 nonuniform families 21 positive-product baseline zeros 11 activated 0
+[(2, 3), (2, 4)] tested ranks with nonuniform orbits 7 nonuniform families 69 positive-product baseline zeros 45 activated 0
+[(3, 2), (4, 2)] tested ranks with nonuniform orbits 8 nonuniform families 26 positive-product baseline zeros 39 activated 0
+[(2, 1), (3, 1), (7, 1)] tested ranks with nonuniform orbits 7 nonuniform families 25 positive-product baseline zeros 22 activated 0
+[(2, 1), (2, 1), (8, 1)] tested ranks with nonuniform orbits 7 nonuniform families 24 positive-product baseline zeros 30 activated 0
+equal nonzero products changed: [(2, 1), (3, 1), (9, 1)] rank 5 blocks [(1, 0, 1)] irrep ((2,), (1, 1, 1), (3, 3, 3)) indices (1, 1) new gap 1
+equal nonzero products changed: [(2, 1), (3, 1), (9, 1)] rank 5 blocks [(1, 0, 1), (1, 1, 0)] irrep ((2,), (1, 1, 1), (3, 3, 3)) indices (1, 1) new gap 1
+equal nonzero products changed: [(2, 1), (3, 1), (9, 1)] rank 5 blocks [(0, 0, 1)] irrep ((2,), (1, 1, 1), (3, 3, 3)) indices (1, 1) new gap 1
+equal nonzero products changed: [(2, 1), (3, 1), (9, 1)] rank 5 blocks [(0, 0, 1), (1, 1, 0)] irrep ((2,), (1, 1, 1), (3, 3, 3)) indices (1, 1) new gap 1
+[(2, 1), (3, 1), (9, 1)] tested ranks with nonuniform orbits 9 nonuniform families 31 positive-product baseline zeros 63 activated 1
+[(2, 1), (4, 1), (6, 1)] tested ranks with nonuniform orbits 7 nonuniform families 29 positive-product baseline zeros 23 activated 0

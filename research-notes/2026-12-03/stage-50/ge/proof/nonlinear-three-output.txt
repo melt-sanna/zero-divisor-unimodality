@@ -1,0 +1,7 @@
+endpoint pairs: 36 central matchings: 15 individually traced routing settings: 43740
+quadratic integer coefficient checks: 16200 minimum: 128 minimum chosen linear dominance: 0
+short length 0 words 1
+short length 1 words 3
+short length 2 words 6
+short length 3 words 12
+short words: 22 with zero routing total: 2

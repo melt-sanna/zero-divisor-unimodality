@@ -1,0 +1,2 @@
+Rayleigh difference, increasing powers of t: [-223200, 748524, 4644]
+100 times maximum on [0,1/10]: -14830116

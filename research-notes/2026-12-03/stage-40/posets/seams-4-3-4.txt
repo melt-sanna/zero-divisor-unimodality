@@ -1,0 +1,1 @@
+exact real-root counts passed 60 width=4 height=3 copies=4 seconds=1.24 first 3 double blocks checked by separate ideal recursion

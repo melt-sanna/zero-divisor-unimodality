@@ -1,0 +1,6 @@
+direct graph n=3, private=1, systems=729, row=[448, 208, 60, 12, 1]
+direct graph n=3, private=2, systems=19683, row=[16576, 2728, 348, 30, 1]
+direct graph n=4, private=1, systems=6561, row=[3840, 2048, 544, 112, 16, 1]
+n=6, private=3, exact row [261662109696, 20039428096, 708442368, 19020800, 523280, 12072, 168, 1]
+systems 282429536481 coefficients 2..4 [708442368, 19020800, 523280] minor -8922889687040
+strictly decreasing True

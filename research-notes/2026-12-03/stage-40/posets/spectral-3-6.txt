@@ -1,0 +1,1 @@
+exact real-root counts passed 500 width=3 height=6 copies=5 spectral=True seconds=3.00 first 3 double blocks checked by separate ideal recursion

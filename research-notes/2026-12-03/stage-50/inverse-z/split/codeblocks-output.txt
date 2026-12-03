@@ -1,0 +1,2 @@
+segments 648 maximum certified code family cardinality 117978076721962612173940113690014607924988788154242895784412649
+smallest observed normalized gap at a tested extremizer 0.0011077263065814413 (43, 42, 9, 7, 18, 1813, 17, 49, (9, 0))

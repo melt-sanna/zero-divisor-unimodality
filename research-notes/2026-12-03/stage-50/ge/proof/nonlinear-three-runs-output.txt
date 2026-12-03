@@ -1,0 +1,8 @@
+four-run end patterns: 36 pivot histogram: {0: 20, 2: 8, 1: 8}
+verified quadratic coefficients: 1312200 minimum constant-term coefficient: 0
+independent four-site routing settings traced: 138240
+short run-count 0 patterns 1
+short run-count 1 patterns 3
+short run-count 2 patterns 6
+short run-count 3 patterns 12
+short run-patterns verified at every length: 22

@@ -1,0 +1,25 @@
+# Strong equivariant inverse-Z checks and a small-rank proof
+
+The conjecture and all group actions below use ordinary diagonal tensor product. A one-step difference for (i,j) is C_i C_j-C_(i-1) C_(j+1). Larger admissible k telescope into such differences. For j+k greater than the polynomial degree the second coefficient is zero under the usual zero-extension convention. Primary source: [Gao–Li–Xie, Conjecture 1.4, Theorems 1.1 and 1.6](https://arxiv.org/html/2601.17314v1).
+
+## All finite group actions through rank three
+
+For rank three let P,L,I denote the permutation representations on points (rank-one flats), lines (rank-two flats) and incident point-line pairs. Then the coefficients are A,B,B,A with
+
+    A = I-P-L+1,   B=I-P,   B-A=L-1.
+
+Indeed top degree is the rank-sign-corrected equivariant Möbius function, computed by the alternating proper chain formula; this yields A. Degree two comes only from point flats, whose rank-two contractions have top Orlik–Solomon representation equal to their permutation representation on points minus 1. Summing over point flat orbits with induction gives B. Palindromy supplies the other two degrees. These identities also follow by evaluating the fixed-chain Möbius sums at each group element. Nonnegative coefficient representations A,B follow from the source's Proposition 2.1. The permutation representation L contains a trivial summand (there is at least one line), so B-A is honest. The one-step tests are B(B-A) and (B-A)(B+A), up to reflection. This proves all of Conjecture 1.4 in ranks three and below: in rank two the coefficients are P-1,P,P-1, hence the only gap is 2P-1; rank one and zero have no internal indices. This is a subclass theorem, with no claim of novelty over prior work.
+
+For *every even rank* r=2m of a paving matroid, its equivariant central jump C_m-C_(m-1) is precisely the restriction of V_(n-r+2,2^(m-1)) for the point-permutation action on the ground set of size n (here the action is on elements, including possible parallel copies in rank two). This follows by subtracting two consecutive degrees in the published Theorem 1.6 and applying its Proposition 3.2 for the uniform matroid on the stressed block: the uniform central jump is exactly the exceptional Specht module subtracted by that theorem. Each orbit relaxation therefore leaves the jump unchanged. In particular the central one-step self comparison is always an honest representation, since it factors as (C_m-C_(m-1))(C_m+C_(m-1)). This assertion is for r>=2 and for the ground-set permutation, not its induced action on distinct rank-one flats.
+
+## Full group checks
+
+For a group element g, the trace of induction over flat orbits is the sum of traces over fixed flats with their interval actions. Consequently evaluation of every equivariant incidence convolution at g becomes ordinary convolution on the fixed-flat poset, retaining the ORIGINAL matroid ranks even when the fixed poset skips a rank. Alternating chains, bar involution and KL truncations respect these ranks. groups.py uses exactly this principle through the existing universal flag coefficients. For a real virtual class function f, convolution by f on the center of the group algebra has eigenvalues |G| times each irreducible multiplicity divided by that irreducible's dimension, by Schur orthogonality (possibly with dual labels, which preserve the multiset). Thus a negative eigenvalue detects a negative multiplicity, and nonnegative spectrum checks *all* irreducibles at once. The script computes class multiplication by explicit permutations, uses exact eigenvalues and checks every one-step product gap.
+
+All tests passed for Fano/GL(3,2), AG(3,2)/AGL(3,2), the Vámos matroid with its full size-64 automorphism group, and the explicitly defined four-pair rank-four sparse paving matroid with six pair-union circuit-hyperplanes and its size-384 automorphism group. PG(3,2) and its rank-three truncation passed under the whole group GL(4,2), order 20160. Reproduce the last two by calling check with geom(list(range(1,16)),r), r and list(affine_group(4,False)) at r=4,3. For all connected simple graphs with 4–6 vertices and a nontrivial vertex-automorphism action, every graphic matroid passed using the *full graph automorphism image*, not necessarily the full matroid group: 131 graph isomorphism classes. See group-output.txt, pg-output.txt and graphic-output.txt.
+
+## Full symmetric factors of a stressed hyperplane
+
+single.py independently uses the uniform character formula (Theorem 1.1), sums over invariant subsets of cycles, evaluates hook characters and the middle rectangular correction by Murnaghan–Nakayama, and subtracts the single stressed hyperplane via Theorem 1.6. Ordinary character-table inner products for S_h x S_d test every irreducible of the stabilizer of a single distinguished size-h hyperplane with d outside elements. For 4<=h<=10, 2<=d<=5 and 3<=r<=h, all 140 cases passed all indices. The identity character is the scalar dimension; exact multiplicities were checked to be integers.
+
+No negative irreducible multiplicity or proof in all ranks was obtained.

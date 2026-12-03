@@ -1,0 +1,19 @@
+zero 4 cumulative 4 distinct signatures 3
+scalar1 21 cumulative 25 distinct signatures 15
+scalar2 23 cumulative 48 distinct signatures 29
+scalar3 11 cumulative 59 distinct signatures 35
+s1,s1 51 cumulative 110 distinct signatures 75
+r1.0,r1.0,r1.1 90 cumulative 200 distinct signatures 122
+r1.0,r1.1,inf1 70 cumulative 270 distinct signatures 158
+r1.0,r2.0 49 cumulative 319 distinct signatures 181
+r1.0,r2.1 240 cumulative 559 distinct signatures 256
+r1.0,r2.3 75 cumulative 634 distinct signatures 282
+r3.0 74 cumulative 708 distinct signatures 300
+r3.3 17 cumulative 725 distinct signatures 306
+s1,r1.0 143 cumulative 868 distinct signatures 369
+s2 107 cumulative 975 distinct signatures 398
+r1.0,r1.1 61 cumulative 1036 distinct signatures 419
+r2.0 44 cumulative 1080 distinct signatures 429
+r2.3 12 cumulative 1092 distinct signatures 434
+s1 27 cumulative 1119 distinct signatures 443
+finished 18 1119 443

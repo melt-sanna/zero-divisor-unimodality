@@ -1,0 +1,10 @@
+stub matchings 10395 labelled cubic multigraphs 47 isomorphism classes 8
+00 01 11 22 23 33 matchings 243 counts (16, 0, 0) connected False
+00 01 11 23 23 23 matchings 324 counts (24, 0, 0) connected False
+00 01 12 12 23 33 matchings 1944 counts (16, 8, 8) connected True
+00 01 12 13 22 33 matchings 648 counts (8, 8, 8) connected True
+00 01 12 13 23 23 matchings 3888 counts (20, 12, 12) connected True
+01 01 01 23 23 23 matchings 108 counts (36, 0, 0) connected False
+01 01 02 13 23 23 matchings 1944 counts (24, 20, 16) connected True
+01 02 03 12 13 23 matchings 1296 counts (22, 22, 22) connected True
+certified open intervals: c* 220083/1000000 55021/250000 disconnected threshold 7479/62500 29917/250000

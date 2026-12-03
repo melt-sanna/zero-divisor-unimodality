@@ -1,0 +1,15 @@
+connected 2 1
+connected 3 2
+connected 4 5
+connected 5 12
+connected 6 33
+connected 7 90
+connected 8 261
+connected 9 766
+connected 10 2312
+connected 11 7068
+connected 12 21965
+connected 13 68954
+private-prime removals 101469 unresolved 1
+private-prime removals 1 unresolved 0
+u 9699690 v 2 total 101470 counts [1, 1, 2, 5, 12, 33, 90, 261, 766, 2312, 7068, 21965, 68954] rounds [101469, 1] unresolved 0 seconds 6.88

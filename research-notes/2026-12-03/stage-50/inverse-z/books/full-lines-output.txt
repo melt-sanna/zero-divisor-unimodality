@@ -1,0 +1,1 @@
+Full formula agrees with flat sectors; strict internal gaps: 495 page multisets.

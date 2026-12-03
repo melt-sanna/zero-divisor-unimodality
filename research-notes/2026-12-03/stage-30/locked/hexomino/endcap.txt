@@ -1,0 +1,8 @@
+pose 0 corner 1 placements nodes feasible (71, 2, True) seconds 0.02
+pose 0 corner 2 placements nodes feasible (573, 4, True) seconds 0.07
+pose 0 corner 3 placements nodes feasible (1570, 11, True) seconds 0.15
+pose 0 corner 4 placements nodes feasible (3054, 13, True) seconds 0.77
+pose 4 corner 1 placements nodes feasible (68, 2, True) seconds 0.02
+pose 4 corner 2 placements nodes feasible (560, 3, True) seconds 0.05
+pose 4 corner 3 placements nodes feasible (1592, 4, True) seconds 0.14
+pose 4 corner 4 placements nodes feasible (3058, 8, True) seconds 0.28

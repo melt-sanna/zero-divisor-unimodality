@@ -1,0 +1,6 @@
+ports 4 all alternatives to fixed matching 2
+ports 6 all alternatives to fixed matching 14
+ports 8 all alternatives to fixed matching 104
+ports 10 all alternatives to fixed matching 944
+ports 12 all alternatives to fixed matching 10394
+eight-port target: join [(0, 1), (2, 4)] distinct outputs ((3, 9), (5, 8)) ((3, 8), (5, 9))

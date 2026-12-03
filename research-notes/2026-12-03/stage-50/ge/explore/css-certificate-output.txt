@@ -1,0 +1,6 @@
+W5 default patterns by missed channels [(0, 243)] first failure []
+W5-rim default patterns by missed channels [(0, 243)] first failure []
+W7-hub default patterns by missed channels [(0, 1176), (1, 801), (3, 210)] first failure [((0, 0, 0, 0, 0, 0, 0), [2])]
+W7-rim default patterns by missed channels [(0, 1176), (1, 801), (3, 210)] first failure [((0, 0, 0, 0, 0, 1, 1), [2])]
+Fano default patterns by missed channels [(0, 465), (1, 240), (3, 24)] first failure [((0, 0, 0, 1, 1, 1), [2])]
+E8 default patterns by missed channels [(0, 927), (1, 1008), (3, 252)] first failure [((0, 0, 0, 0, 1, 1, 1), [2])]

@@ -1,0 +1,1 @@
+Verified 26450 exact per-hyperplane identities, ranks 3..25 and sizes up to 60.

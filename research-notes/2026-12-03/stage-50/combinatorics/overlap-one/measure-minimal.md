@@ -1,0 +1,9 @@
+# A characteristic-function test of the original packing moments
+
+Take a=b=1, d=g+2, K=g+3, A_r=N(r+1). In the BKS trunk recursion put u_0=x^{g+1}/(g+1)! and u_{r+1}=I^g[x(1-x)u_r], with I^g the g-fold integration operator from 0. Then A_r=(dr+K)! integral_0^1 (1-x)u_r(x) dx. This applies directly to the packing moments; the accompanying script uses integer coefficients in the divided power basis.
+
+Bounding x(1-x) by 1/4 gives A_r <= 4^{-r}(dr+K)!/(gr+K)!. The binomial bound binom(dr+K,2r) <= (d/g)^K [d^d/(4g^g)]^r follows by evaluating the binomial theorem at 2/g. Write H=4 sqrt(g^g/d^d). Any representing X has Stieltjes-determinate moments by Carleman and its symmetrized square root has a characteristic function f holomorphic on |Im t|<H. On |Im t|<=h<H its bound is B=(d/g)^K/(1-(h/H)^2), using |cos(t sqrt X)|<=cosh(Im(t) sqrt X).
+
+Consequently a falsification test on the actual counts is available: f((4h/pi)artanh w) must have absolute value <=B in the unit disk. All its Taylor coefficients are explicit combinations of A_j. Write k=4h sqrt X/pi. The polynomials for exp(ik artanh w) obey C_0=1, C_1=ik, C_{n+1}=ik C_n+n(n-1)C_{n-1}, giving coefficients C_n/n!. Taking the real part and expectation uses just the packing moments. The error after degree 2N on the real axis at t is <=B q^{N+1}/(1-q), q=tanh(pi t/(4h))^2. Any non-positive-definite matrix (f(t_i-t_j)), after allowing these errors, would contradict the conjecture.
+
+For g=3, h=0.9H, and N=350 the characteristic-function candidates are f(0.4)=0.121269830959, f(0.6)=-0.081197806580, f(0.8)=-0.127985720027. The matrix on 0,0.1,...,0.8 has numerical smallest eigenvalue 0.000414001395 with analytic truncation uncertainty in operator norm below 6.2e-11. Arithmetic in the reported values used 700 decimal digits, without interval certification. A negative characteristic-function value alone is allowed. This limited test finds no counterexample and does not establish a positive law.

@@ -1,0 +1,5 @@
+(1, 1, 1, 1) marked deficit; unused K transfer; K plus entire p-slice: [0, 16, 16]
+(2, 1, 1) marked deficit; unused K transfer; K plus entire p-slice: [0, 40, 44]
+(2, 2) marked deficit; unused K transfer; K plus entire p-slice: [-1, 25, 28]
+(3, 1) marked deficit; unused K transfer; K plus entire p-slice: [1, 27, 36]
+(4,) marked deficit; unused K transfer; K plus entire p-slice: [0, 5, 8]

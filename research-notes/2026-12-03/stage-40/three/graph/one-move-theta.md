@@ -1,0 +1,15 @@
+# One ReCom move eliminates a path of three districts
+
+**Theorem.** Let G be a finite biconnected undirected graph, partitioned into three connected districts A,B,C of size k each. Assume A and C are nonadjacent. There is a single equal-size ReCom move fixing A after which the three districts are pairwise adjacent. By symmetry one may instead prescribe C as the district to keep.
+
+**Proof.** Inside B put X=N(A) intersect B and Y=N(C) intersect B. There exist two vertex-disjoint X-to-Y paths in B, allowing single-vertex paths in X intersect Y. Indeed, contract A and C to terminals a,c and retain all of B. The terminals are nonadjacent. Deletion of any one vertex of B leaves a path from a to c, by connectivity of G after that deletion. The vertex form of Menger's theorem supplies two internally disjoint a-to-c paths. Their interiors are the required paths. In particular k>=2.
+
+Extend these two nonempty connected sets to a partition B=B1 union B2 into two connected sets by repeatedly assigning any unassigned vertex adjacent to an assigned set to that set. Connectivity of B ensures progress. Each Bi touches both A and C, and the two Bi are adjacent because they partition the connected set B.
+
+Construct Q from G[B union C] by contracting B1,B2 to terminals s,t respectively, erasing loops and parallel edges. In particular st is an edge. We claim Q is biconnected. After deleting s, connected C and its neighbor t remain, and likewise after deleting t. For x in C, connectivity of G-x implies connectivity after contracting B1 and B2 and additionally absorbing all of A into s: the absorbed set A union B1 is connected; it has no edges to C. Its only possible extra neighbor supplied by A is t, already adjacent to s. This quotient, with loops and multiple edges discarded, is exactly Q-x. This proves the claim.
+
+Take an st-numbering of Q with s first and t last. Every initial interval and complementary terminal interval are connected. Starting with the initial singleton s, add exactly k-|B1| vertices in this order: these are vertices of C, since 1<=|B1|<=k-1 and |C|=k. Expanding s to B1 and t to B2 gives two connected sets of exactly k vertices each. They touch by the original edge between B1 and B2, and each touches A via its own Bi. Holding A fixed and replacing B,C by these sets is legal since B and C were adjacent. The move is nontrivial because C had no neighbor in A. QED.
+
+The proof only needs a biconnected original graph and the specified connected districts. The same construction preserves *unequal* sizes |B| and |C| whenever |C|>=min(|B1|,|B2|): choose the larger piece as the starting terminal and add the size of the smaller piece from C. If equality would use all of C, the remaining terminal still gives a connected district. Equal sizes automatically satisfy the stronger strict inequality used above.
+
+**Scope for the square.** Every state is now at distance at most one from a state with a theta interface. The original connectivity question reduces to connecting the theta states in the full move graph. This theorem alone does not assert that paths between theta states can avoid path-adjacency intermediates.

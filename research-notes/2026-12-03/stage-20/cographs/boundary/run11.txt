@@ -1,0 +1,23 @@
+n=2 graphs=2 hashPairs=0 exactPairs=0
+n=3 graphs=4 hashPairs=0 exactPairs=0
+n=4 graphs=10 hashPairs=0 exactPairs=0
+n=5 graphs=24 hashPairs=0 exactPairs=0
+n=6 graphs=66 hashPairs=0 exactPairs=0
+n=7 graphs=180 hashPairs=0 exactPairs=0
+n=8 graphs=522 hashPairs=0 exactPairs=0
+n=9 graphs=1532 hashPairs=0 exactPairs=0
+n=10 graphs=4624 hashPairs=0 exactPairs=0
+n=11 graphs=14136 hashPairs=0 exactPairs=0
+through 3 triples=8 zeroBoth=8 asymmetricZero=0
+through 4 triples=80 zeroBoth=64 asymmetricZero=0
+through 5 triples=516 zeroBoth=332 asymmetricZero=0
+through 6 triples=2884 zeroBoth=1548 asymmetricZero=0
+through 7 triples=14224 zeroBoth=6372 asymmetricZero=0
+through 8 triples=66888 zeroBoth=25684 asymmetricZero=0
+through 9 triples=299492 zeroBoth=99928 asymmetricZero=0
+through 10 triples=1305300 zeroBoth=384408 asymmetricZero=0
+through 11 triples=5546476 zeroBoth=1458040 asymmetricZero=0
+boundary=0 distinctRatios=129574 cographMatchedOrderedPairs=0 support0=0 support1=9374
+boundary=1 distinctRatios=71740 cographMatchedOrderedPairs=0 support0=0 support1=0
+boundary=2 distinctRatios=33955 cographMatchedOrderedPairs=0 support0=0 support1=0
+boundary=3 distinctRatios=162050 cographMatchedOrderedPairs=0 support0=0 support1=9374

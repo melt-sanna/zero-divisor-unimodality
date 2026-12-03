@@ -1,0 +1,1 @@
+Strict Bernstein certificates: 1274 (rank,hole dimension) pairs, all chart subsets; ranks 2 through 50

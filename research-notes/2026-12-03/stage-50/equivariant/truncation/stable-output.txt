@@ -1,0 +1,4 @@
+Every n with n*s>r certified: b,s,r 3 2 4 support cutoff 6 nontrivial stored multiplicity checks 5228
+Every n with n*s>r certified: b,s,r 3 2 5 support cutoff 8 nontrivial stored multiplicity checks 34332
+Every n with n*s>r certified: b,s,r 4 2 4 support cutoff 6 nontrivial stored multiplicity checks 7500
+Every n with n*s>r certified: b,s,r 4 3 4 support cutoff 6 nontrivial stored multiplicity checks 8512

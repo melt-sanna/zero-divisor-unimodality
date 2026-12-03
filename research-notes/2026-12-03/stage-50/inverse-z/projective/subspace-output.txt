@@ -1,0 +1,2 @@
+exact parameter triples, two formulas, all strict: 2926
+AG(5,2): [9765, 32768, 51584, 58280, 51584, 32768, 9765]

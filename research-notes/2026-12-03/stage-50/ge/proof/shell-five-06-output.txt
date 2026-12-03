@@ -1,0 +1,1 @@
+path size 5 ends (0, 6) positive far multigraphs 267219 distinct rows 52824 gap lower times 1e6 46192

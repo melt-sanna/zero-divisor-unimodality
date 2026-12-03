@@ -1,0 +1,19 @@
+squarefree n 2 graphs 6 distinct images within graphs 2 demand path bins 2
+squarefree n 3 graphs 126 distinct images within graphs 20 demand path bins 14
+squarefree n 4 graphs 5005 distinct images within graphs 612 demand path bins 310
+squarefree n 5 graphs 150 distinct images within graphs 2492 demand path bins 1070
+squarefree n 6 graphs 150 distinct images within graphs 5152 demand path bins 1392
+squarefree n 7 graphs 150 distinct images within graphs 11200 demand path bins 2268
+polynomial 3 paths demand bins 36 repeated-edge bins 22 strict demand bins 0
+polynomial 3 linked exits demand bins 36 repeated-edge bins 22 strict demand bins 0
+polynomial 3 coarsened colors demand bins 18 repeated-edge bins 11 strict demand bins 0
+polynomial 4 paths demand bins 278 repeated-edge bins 252 strict demand bins 0
+polynomial 4 linked exits demand bins 278 repeated-edge bins 252 strict demand bins 0
+polynomial 4 coarsened colors demand bins 139 repeated-edge bins 126 strict demand bins 0
+polynomial 5 paths demand bins 348 repeated-edge bins 340 strict demand bins 0
+polynomial 5 linked exits demand bins 302 repeated-edge bins 298 strict demand bins 0
+polynomial 5 coarsened colors demand bins 151 repeated-edge bins 149 strict demand bins 0
+polynomial 6 paths demand bins 180 repeated-edge bins 180 strict demand bins 0
+polynomial 6 linked exits demand bins 180 repeated-edge bins 180 strict demand bins 16
+polynomial 6 coarsened colors demand bins 88 repeated-edge bins 88 strict demand bins 8
+two opposite exit bijections on common unordered exits [((0, 2), (1, 3)), ((0, 3), (1, 2))]

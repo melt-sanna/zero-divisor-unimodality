@@ -1,0 +1,9 @@
+all positive integer length tuples certified [[0], [0]] nodes 1
+all positive integer length tuples certified [[0, 1], [0, 1]] nodes 1
+all positive integer length tuples certified [[0, 1, 2, 3], [2, 0, 3, 1]] nodes 1
+one-site full decision with polynomial shortcuts disabled: nodes 24
+fixed (None, None, None, None, None) tail ('all', 155520, [1, 0, 0])
+fixed (None, None, None, 1, None) tail ('all', 256, [1, 1, 1])
+fixed (1, None, None, 2, None) tail ('all', 512, [4, 2, 2])
+fixed (1, 2, 3, 4, 5) tail ('all', 1, [840, 604, 580])
+five sites with length seven: sorted counts [20480, 20272, 12496] quadratic margin -3102464 original inequality holds

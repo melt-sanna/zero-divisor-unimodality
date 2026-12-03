@@ -1,0 +1,2 @@
+unweighted macro settings by channel {None: 15, 0: 22, 2: 22, 1: 22}
+certified default/channel pairs 243 one positive orientation 162 both 81 constant in every certificate 484

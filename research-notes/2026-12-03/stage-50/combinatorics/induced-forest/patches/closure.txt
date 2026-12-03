@@ -1,0 +1,7 @@
+closure profiles 941 arcs 8469 potential range 0 29 passes 4
+1 2 2 (0, ' C0')
+2 8 10 (2, ' S0 S1')
+3 32 35 (0, ' C0 C0 C0')
+4 96 96 (2, ' C0 C0 S0 S1')
+5 233 233 (0, ' C0 C0 C0 C0 C0')
+minimum including seed 0

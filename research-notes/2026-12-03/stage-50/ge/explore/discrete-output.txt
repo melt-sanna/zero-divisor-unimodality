@@ -1,0 +1,11 @@
+8 0 assignments 1679616 strong bound passed
+8 1 assignments 1679616 strong bound passed
+8 2 assignments 1679616 strong bound passed
+8 3 assignments 1679616 strong bound passed
+9 0 assignments 10077696 strong bound passed
+9 1 assignments 10077696 strong bound passed
+9 2 assignments 10077696 strong bound passed
+9 3 assignments 10077696 strong bound passed
+10 0 assignments 60466176 strong bound passed
+10 1 assignments 60466176 strong bound passed
+total 167961600

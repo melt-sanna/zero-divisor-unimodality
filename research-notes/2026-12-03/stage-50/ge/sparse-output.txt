@@ -1,0 +1,10 @@
+words [[0, 1, 2], [0, 1, 2]] weights [1, 2, 3]
+h F T U 0 1 6 11 signed difference 22 leading margin 14
+A,B,C by switch degree [1, 0, 11, 0] [0, 6, 22, 18] [0, 6, 0, 6]
+words [[0, 3, 2], [1, 3, 4], [0, 1, 2, 4]] weights [1, 2, 1, 3, 2]
+h F T U 1 6 26 24 signed difference 0 leading margin 2704
+A,B,C by switch degree [0, 12, 10, 132, 152, 0] [0, 0, 52, 102, 168, 96] [0, 0, 52, 102, 168, 96]
+words [[0, 5, 2], [4, 3, 5], [0, 1, 2], [1, 3, 4]] weights [1, 1, 2, 1, 2, 3]
+h F T U 2 15 54 27 signed difference -72 leading margin 42336
+A,B,C by switch degree [0, 0, 60, 64, 364, 344, 192] [0, 0, 0, 216, 312, 328, 144] [0, 0, 0, 216, 384, 376, 144]
+fixed-seed additional checks by number of initial circuits {0: 31, 1: 18, 2: 11, 3: 12}

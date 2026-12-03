@@ -1,0 +1,16 @@
+square regions ((0, 1), (3, 4), (8, 9), (5, 2))
+ordinary square 80 settings; target,other target,hybrids 1 1 0 0 only species-pure configurations 2 complete shell counts (2816, 2816, 2816)
+ordering cones 1296 distinct row sets 324
+worst normalized C^2-A(B-C) 5/841 cones without strong certificate 0
+square regions ((0, 2), (3, 9), (8, 4), (5, 1))
+ordinary square 80 settings; target,other target,hybrids 1 1 0 0 only species-pure configurations 2 complete shell counts (3244, 2764, 2660)
+ordering cones 1296 distinct row sets 1296
+worst normalized C^2-A(B-C) 1829/654481 cones without strong certificate 0
+square regions ((0, 4), (3, 1), (8, 2), (5, 9))
+ordinary square 80 settings; target,other target,hybrids 1 1 0 0 only species-pure configurations 2 complete shell counts (2764, 3244, 2660)
+ordering cones 1296 distinct row sets 1296
+worst normalized C^2-A(B-C) 1829/654481 cones without strong certificate 0
+square regions ((0, 9), (3, 2), (8, 1), (5, 4))
+ordinary square 80 settings; target,other target,hybrids 1 1 0 0 only species-pure configurations 2 complete shell counts (2496, 2496, 2688)
+ordering cones 1296 distinct row sets 324
+worst normalized C^2-A(B-C) 5/841 cones without strong certificate 0

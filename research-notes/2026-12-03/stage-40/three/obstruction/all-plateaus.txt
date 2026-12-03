@@ -1,0 +1,21 @@
+joint pair minimizers by compact corner count 10 {2: 4}
+10 4 plateaus {(False, 0): 4} strict_local_losses {0: 4}
+12 34 plateaus {(True, 0): 9} strict_local_losses {}
+original plateau 192 corner_states 192 exit_states 160 min_loss 0
+joint pair minimizers by compact corner count 13 {0: 16, 1: 16}
+13 192 plateaus {(True, 0): 1} strict_local_losses {0: 32}
+14 568 plateaus {(True, 0): 1} strict_local_losses {}
+15 1660 plateaus {(True, 0): 1} strict_local_losses {}
+16 4012 plateaus {(True, 0): 1} strict_local_losses {}
+17 8432 plateaus {(True, 0): 1} strict_local_losses {}
+18 16350 plateaus {(True, 0): 1} strict_local_losses {}
+19 25488 plateaus {(True, 0): 1} strict_local_losses {}
+20 35684 plateaus {(True, 0): 1} strict_local_losses {}
+21 40664 plateaus {(True, 0): 1} strict_local_losses {}
+22 42582 plateaus {(True, 0): 1} strict_local_losses {}
+23 35760 plateaus {(True, 0): 1} strict_local_losses {}
+24 27982 plateaus {(True, 0): 1} strict_local_losses {}
+25 15260 plateaus {(True, 0): 1, (True, 2): 24} strict_local_losses {}
+26 8120 plateaus {(True, 0): 1, (True, 1): 8, (True, 3): 24} strict_local_losses {}
+27 1708 plateaus {(True, 1): 17, (True, 2): 24} strict_local_losses {}
+total 264500

@@ -1,0 +1,1 @@
+6x6 connected interior masks 1236; two-exposed states 10646; states with no one-step full exposure 0; states with no one-step outer theta 0; tested frozen masks 1404

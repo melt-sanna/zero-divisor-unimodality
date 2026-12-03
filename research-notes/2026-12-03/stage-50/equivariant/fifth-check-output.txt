@@ -1,0 +1,9 @@
+complete graph K6 (A,B,C) and four nonnegative dimension contributions: (120, 360, 540) (8640, 6000, 38880, 11280)
+four-cycle with two bridges (A,B,C) and four nonnegative dimension contributions: (3, 14, 27) (34, 27, 42, 12)
+five parallel two-edge paths with one shortened (A,B,C) and four nonnegative dimension contributions: (16, 65, 110) (513, 304, 1104, 544)
+Fixed-lattice trace identities compared: 16
+Boolean rank five, S4 fixing the fifth point, shape (1, 1, 1, 1) : (0, 0, 0, 0) total 0
+Boolean rank five, S4 fixing the fifth point, shape (2, 1, 1) : (0, 1, 0, 0) total 1
+Boolean rank five, S4 fixing the fifth point, shape (2, 2) : (0, 1, -1, 0) total 0
+Boolean rank five, S4 fixing the fifth point, shape (3, 1) : (1, 0, 2, 0) total 3
+Boolean rank five, S4 fixing the fifth point, shape (4,) : (2, 0, 1, 0) total 3

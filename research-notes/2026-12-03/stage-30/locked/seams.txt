@@ -1,0 +1,4 @@
+source tilings 38 within-board repeatable bands [] total 0
+height=20 columns=40 allowed_joins=38 cycle_length=0
+height=30 columns=432 allowed_joins=430 cycle_length=0
+height=35 columns=1560 allowed_joins=1548 cycle_length=0

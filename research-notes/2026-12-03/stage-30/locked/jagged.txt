@@ -1,0 +1,1 @@
+longest prefixes {20: (3, 'S20-Z01', False, 5), 30: (7, 'S30-P01', False, 3), 35: (11, 'S35-P05', False, 6)}

@@ -1,0 +1,3 @@
+hyperplane blocks () interior 1 exterior 1 gap 0
+hyperplane blocks (2,) interior 1 exterior 0 gap 1
+hyperplane blocks (0, 2) interior 1 exterior 0 gap 1

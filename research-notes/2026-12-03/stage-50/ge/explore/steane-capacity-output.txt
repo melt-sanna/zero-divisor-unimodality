@@ -1,0 +1,12 @@
+degree / nonzero capacity classes (B coefficient,assigned mass,multiplicity)
+0 [(532, '364', 1)]
+1 [(160, '120', 7)]
+2 [(40, '104/3', 21)]
+3 [(0, '0', 7), (8, '8', 28)]
+4 [(0, '0', 35)]
+5 [(0, '0', 21)]
+6 [(0, '0', 7)]
+7 [(0, '0', 1)]
+equal-bias polynomial coefficients, ascending
+[[532, 532, 532], [1484, 1120, 1120], [1680, 840, 840], [952, 224, 224], [224, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]]
+capacities passed; unconditional empty-set slack 168.

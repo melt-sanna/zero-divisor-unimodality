@@ -1,0 +1,15 @@
+(0, 1) smallest leading principal determinant: 6960
+(0, 2) smallest leading principal determinant: 26160
+(0, 3) smallest leading principal determinant: 9600
+(0, 4) smallest leading principal determinant: 8240
+(0, 5) smallest leading principal determinant: 2800
+(1, 2) smallest leading principal determinant: 6322
+(1, 3) smallest leading principal determinant: 2320
+(1, 4) smallest leading principal determinant: 1600
+(1, 5) smallest leading principal determinant: 3280
+(2, 3) smallest leading principal determinant: 8720
+(2, 4) smallest leading principal determinant: 9040
+(2, 5) smallest leading principal determinant: 2400
+(3, 4) smallest leading principal determinant: 24634
+(3, 5) smallest leading principal determinant: 6540
+(4, 5) smallest leading principal determinant: 6780

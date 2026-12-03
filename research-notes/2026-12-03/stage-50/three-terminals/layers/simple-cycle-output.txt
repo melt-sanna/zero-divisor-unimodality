@@ -1,0 +1,9 @@
+2 0
+3 0
+4 5
+5 13
+6 40
+7 93
+8 250
+9 612
+color-orbits with at least four leaves of each color 1013

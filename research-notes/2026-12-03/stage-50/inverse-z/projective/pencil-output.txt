@@ -1,0 +1,2 @@
+All field sizes and all allowed pencil sizes certified in ranks 2..16.
+Exact univariate Newton certificates: 192

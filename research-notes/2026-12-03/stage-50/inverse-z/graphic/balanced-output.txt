@@ -1,0 +1,16 @@
+homogeneous size 1 all n>=2l verified
+homogeneous size 2 all n>=2l verified
+homogeneous size 3 all n>=2l verified
+homogeneous size 4 all n>=2l verified
+homogeneous size 5 all n>=2l verified
+homogeneous size 6 all n>=2l verified
+homogeneous size 7 all n>=2l verified
+homogeneous size 8 all n>=2l verified
+homogeneous size 9 all n>=2l verified
+homogeneous size 10 all n>=2l verified
+homogeneous size 11 all n>=2l verified
+homogeneous size 12 all n>=2l verified
+homogeneous size 13 all n>=2l verified
+homogeneous size 14 all n>=2l verified
+homogeneous size 15 all n>=2l verified
+homogeneous size 16 all n>=2l verified

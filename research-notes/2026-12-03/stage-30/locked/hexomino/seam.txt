@@ -1,0 +1,2 @@
+pose 0 displacements with tile-respecting interfaces [48] locked []
+pose 4 displacements with tile-respecting interfaces [48] locked []

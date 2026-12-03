@@ -1,0 +1,6 @@
+n=3, states=729, coefficients=[0, 320, 304, 92, 12, 1]
+n=4, states=6561, coefficients=[0, 2368, 2800, 1168, 208, 16, 1]
+n=5, states=59049, coefficients=[0, 16832, 24384, 13680, 3680, 452, 20, 1]
+n=6, states=531441, coefficients=[0, 116608, 202112, 145344, 55120, 11192, 1040, 24, 1]
+unimodality checked by exact integer arithmetic for 3 <= n <= 99
+mean different-circuit vertices at levels 5,6,7: 1040/113, 9, 10
