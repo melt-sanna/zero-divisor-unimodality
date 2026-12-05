@@ -2,14 +2,15 @@
 \documentclass[11pt]{article}
 \usepackage{amsmath,amssymb,amsthm,hyperref}
 \usepackage[margin=1in]{geometry}
+\hypersetup{hidelinks,pdfauthor={Xu Chenshuo},pdftitle={Unimodality of independence polynomials of zero-divisor graphs modulo integers}}
 \newtheorem{theorem}{Theorem}
 \title{Unimodality of independence polynomials of zero-divisor graphs modulo integers}
-\author{Xu Chenshuo\\Independent Researcher\\\texttt{xcs277891@gmail.com}}
-\date{November 30, 2026}
+\author{Xu Chenshuo}
+\date{}
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove Conjecture 1 of Bilal Ahmad Rather: the independence polynomial of the zero-divisor graph of \(\mathbb Z/n\mathbb Z\) is unimodal for every integer \(n\ge2\).
+I prove Conjecture 1 of Bilal Ahmad Rather. The independence polynomial of the zero-divisor graph of \(\mathbb Z/n\mathbb Z\) is unimodal for every integer \(n\ge2\).
 A coefficient estimate gives a uniform proof for \(n\ge2^{34}\). A finite reduction and exact integer certificates cover all smaller moduli. Lean 4.33.1 checks the universal statement, with four closed finite evaluations using \texttt{native\_decide}. A separate C++ implementation provides an independent finite replay.
 \end{abstract}
 \begin{theorem}
@@ -87,7 +88,7 @@ In that same interval \(i_k\ge 2^\alpha/[2(\alpha+1)]\). To see this start from 
 
 The total curvature is at least \((i_k-S)/(5\alpha)-2S>0\), since \(2^{3B+10}>2(\alpha+1)(10\alpha+1)\) for \(\alpha\le n\le 2^B\). Thus the consecutive first differences strictly decrease through the center. For every \(k\ge(\alpha+d)/2\) each shifted binomial term is nonincreasing, since \(2k\ge \ell+2j\) follows from \(\ell+j\le\alpha\). The increasing result reaches \(k\le\alpha/2-H\) and the decreasing result starts within the central interval. Its extra margin of two covers all integer roundings. Therefore the differences cannot turn positive after turning negative.
 
-\section{Checking (1) for \(n\ge2^{34}\)}
+\section{Checking (1) for \texorpdfstring{\(n\ge2^{34}\)}{n at least 2 to the power 34}}
 
 Let \(p\) be the smallest prime factor. Suppose \(\Omega(n)\ge3\), counting prime factors with multiplicity. Then \(p\le n^{1/3}\) and \(\alpha\ge n/(2p)\). If a distinct prime \(q\mid n\) exists, take all multiples of \(p\) not divisible by \(q\), of which there are \(n(1-1/q)/p\). Otherwise take multiples with exact \(p\)-adic valuation one, which form an independent set since \(p^3\mid n\). Consequently \(\alpha\ge n^{2/3}/2\ge24\sqrt n\) as soon as \(n\ge48^6\), which is strictly less than \(2^{34}\). The sharper criterion here uses \textbf{24}; the bound \textbf{48} for \(\alpha/\sqrt n\) does not follow at this cutoff from these estimates.
 
@@ -135,7 +136,7 @@ print("large", u, H, X**2 > (288*H**2)**3, X > 48**6)
 large 29 146 True True
 \end{verbatim}
 
-\section{The cases \(\Omega(n)\le2\)}
+\section{The cases \texorpdfstring{\(\Omega(n)\le2\)}{with at most two prime factors}}
 
 For a prime there are no vertices, and for \(p^2\) they form a clique. For \(pq\) with distinct primes the graph is complete bipartite and its polynomial is \((1+x)^a+(1+x)^b-1\), with \(a=\min(p,q)-1\le b=\max(p,q)-1\). Its coefficients from rank one onwards are sums of the respective binomial coefficients; subtracting one from the constant does not affect differences there.
 
@@ -192,11 +193,25 @@ When \(16a\ge7\alpha\), the binomial ratio is at most \((9/16)^\delta\le 2^{-3\d
 \]
 Each tail cutoff is independently sufficient, so the smaller required gap may be used. For all retained terms the replay evaluates the binomial ratios with directed integer rounding. Their endpoint bounds can be used throughout each rank interval because the ratios decrease with \(k\). Integer overflow, exhausted resource budgets, and undecidable interval signs cannot produce a success certificate. An undecided single difference flanked by nonnegative differences on the left and nonpositive differences on the right is compatible with either sign and preserves unimodality.
 
+\section{Discovery and unsuccessful approaches}
+Searching by construction rather than by problem number led me to Nagy's proof of an earlier candidate on double-factorial pattern packings~\cite{nagy}.
+
+For the present problem, my first uniform estimate proved unimodality for \(n\ge 2^{96}\), leaving too many smaller moduli for a direct check. The useful question was how large an independent set I could guarantee relative to the number of divisor classes. Criterion~(1) makes that comparison precise: once \(H\ge50\), it suffices that \(\alpha\ge24\sqrt n\) and \(\sqrt{\alpha}/H\ge12\), where \(H=\tau(n)+3\lceil\log_2 n\rceil+12\).
+
+The smallest prime factor \(p\) controls both sides of the comparison. Suppose \(n\) has at least three prime factors counted with multiplicity; Section~3 treats the other cases. The independent set in Section~2 gives \(\alpha\ge n/(2p)\). Since \(p\le n^{1/3}\), this gives \(\alpha\ge n^{2/3}/2\), already enough for the first inequality when \(n\ge48^6<2^{34}\). For the second inequality it pays to keep \(p\) in the calculation. When \(p=2\), for example, \(\alpha\ge n/4\) even though the divisor bound is relatively large, \(\tau(n)\le29n^{1/5}\). At \(X=2^{34}\), the resulting upper bound for \(H\) is 3365, and \(\sqrt{X/4}=65536>12\cdot3365\). When \(p\ge131\), the independent-set estimate is weaker, but the divisor bound improves to \(\tau(n)\le n^{1/7}\). The table in Section~2 pairs the bounds in the intervening prime ranges. In each range the resulting lower bound for \(\sqrt{\alpha}/H\) increases with \(n\) above \(X\). Checking the bounds at this one endpoint therefore covers the entire upper range.
+
+Below \(X\), a different saving matters. A small numerical difference between adjacent coefficients can hide a second peak, so the finite replay uses exact sign bounds. Yet if only one difference remains undecided between an increasing prefix and a decreasing suffix, either sign is compatible with unimodality. Recognizing that distinction reduced the work required of the finite certificate.
+
 \section{Verification and availability}
 The companion proof archive includes Lean sources, locked dependencies, exact certificate input and output, replay scripts, and the actual axiom audit. From its root the Windows replay entry point is \verb|python replay_proof.py --build .lake/replay-proof|. See \texttt{RESULT.md} for the independent C++ commands. The checked Lean declarations are \texttt{ZeroDivisors.rather\_conjecture} and \texttt{ZeroDivisors.rather\_conjecture\_mode}. The output lists three standard Lean axioms and four \texttt{native\_decide} axioms for closed finite evaluations. These evaluations trust the native compiler and runtime. The infinite-range theorem uses only the three standard axioms.
-\paragraph{AI assistance.} OpenAI Codex and its delegated models were used extensively for literature searches, mathematical exploration and derivation, coding, drafting, and Lean formalization. Claude Code provided a separate assessment of the existing materials without rerunning the proof. The archived certificate and executable verification procedures document the evidence for the claims.
-\begin{thebibliography}{9}
+The versioned \href{https://github.com/melt-sanna/zero-divisor-unimodality/releases/tag/v1.0-preprint}{proof archive and independent finite certificate} supply the large finite data. The supplementary Python program checks the graph model and the coefficient computation on small moduli; run \texttt{python anc/verify\_zero\_divisors.py --last 1500 --direct 30}.
+
+\paragraph{Research contributions.} I initiated the project and specified its literature, falsification and independent-verification requirements. I used Codex and delegated models for literature searches, mathematical derivation, implementation, formalization and drafting. Claude Code assessed the existing materials separately without replaying the proof.
+\enlargethispage{\baselineskip}
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
 \bibitem{rather} B. A. Rather, \emph{Combinatorial and analytic aspects of independence polynomials of zero divisor graphs}, arXiv:2606.04789v1, 2026. \url{https://arxiv.org/abs/2606.04789}
 \bibitem{three} Omega Institute, \emph{Rather Problem 1: three-prime zero divisor independence polynomials}, proof dossier. \url{https://www.trureturing.org/research/rather-2026-zero-divisor-problem-one/}
-\end{thebibliography}
+\bibitem{nagy} Z. Nagy, \emph{A uniform double-factorial construction for consecutive-pattern packings}, \href{https://arxiv.org/abs/2611.06937}{arXiv:2611.06937}.
+\end{thebibliography}\endgroup
 \end{document}
