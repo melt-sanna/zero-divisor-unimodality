@@ -1,9 +1,10 @@
 
 \documentclass[11pt]{article}
-\usepackage{amsmath,amssymb,amsthm,hyperref}
+\usepackage{amsmath,amssymb,amsthm,needspace,hyperref}
 \usepackage[margin=1in]{geometry}
 \hypersetup{hidelinks,pdfauthor={Xu Chenshuo},pdftitle={Unimodality of independence polynomials of zero-divisor graphs modulo integers}}
 \newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}[section]
 \title{Unimodality of independence polynomials of zero-divisor graphs modulo integers}
 \author{Xu Chenshuo}
 \date{}
@@ -17,6 +18,9 @@ A coefficient estimate gives a uniform proof for \(n\ge2^{34}\). A finite reduct
 Let \(G_n\) have as its vertices the representatives \(1\le a<n\) with \(\gcd(a,n)>1\), with distinct vertices adjacent exactly when \(n\mid ab\). If \(i_k\) counts the independent sets of size \(k\) and \(\alpha\) is the independence number, there exists \(0\le m\le\alpha\) such that \(i_0\le\cdots\le i_m\ge\cdots\ge i_\alpha\).
 \end{theorem}
 Here \(i_0=1\). The zero ring for \(n=1\) gives an empty graph and constant polynomial 1. Rather's original paper treats several prime-factor shapes and states the arbitrary-modulus assertion as Conjecture 1 in Section 3 \cite{rather}. A subsequent public result covers three distinct prime factors and also establishes log-concavity in that family \cite{three}.
+
+Group the vertices by their greatest common divisor with \(n\). Count independent sets according to which groups they meet. For each such choice the counts by size expand into shifted binomial rows. Each row has a single peak or two adjacent equal maxima, but their peaks can occur at different sizes. For example, the coefficients of \((1+x)^4+x^4(1+x)^4\) fall from \(6\) at degree \(2\) to \(2\) at degree \(4\), then rise to \(6\) at degree \(6\). To rule out such a valley in \(G_n\), I track the change \(i_{k+1}-i_k\). Under the criterion below, extension counts give growth on the left, and every row is nonincreasing on the right. Near the middle, the longest rows force the successive changes to decrease even after the shorter rows are added. Once the total count begins to fall, it cannot rise again.
+
 \section{A finite criterion}
 
 Let \(N\) be the number of vertices, \(\alpha\) the independence number, \(i_k\) the number of independent \(k\)-sets, \(d=\tau(n)\) the divisor count, and \(B=\lceil\log_2 n\rceil\). Set \(H=d+3B+12\). We prove that the following sufficient conditions imply unimodality:
@@ -145,10 +149,21 @@ Here is a direct check of unimodality. When \(b\le2k+1\), both binomial rows are
 The finite reduction leaves moduli below \(2^{34}\) for which neither (1) nor an independently established special case supplies a certificate.
 
 
+\Needspace{9\baselineskip}
 \section{Covering the smaller moduli}
-We prove a sufficient smoothing condition and then describe the complete enumeration. Suppose the graph is partitioned into an independent set of size \(L\) and an outside set of size \(b\). Assume every outside vertex has at least \(3b+2\) neighbors in the independent set. Fix an independent outside subset of cardinality \(s>0\); let \(d\) be the number of its neighbors inside and \(r=L-d\). Its polynomial is \(x^s(1+x)^r\). The empty outside choice contributes \((1+x)^L\).
-Write \(D_t(k)=\binom tk-\binom t{k-1}\), with binomial coefficients zero outside their support. For \(1\le k\le L/2\), expand \(D_L(k)=\sum_i\binom di D_r(k-i)\). For each negative term of the unweighted difference, the reflected index \(i'=2k-r-1-i\) reverses its sign. For a nonzero negative difference and \(0\le i\le d\), one has \(i<i'\le d-1-i\). The reflected binomial weight is at least the original weight. If the negative term is at \(i=s\), the reflected weight is at least \(\binom d{s+1}\). Since \(d\ge3s+2\), the excess is at least \(\binom ds\). The total negative contribution from nonempty outside choices is bounded above by \(D_L(k)\sum_{s=1}^b\binom bs/\binom{3b+2}s<D_L(k)\). Thus the coefficients increase up to \(\lfloor L/2\rfloor\). Beyond that point each nonempty-choice row is nonincreasing because \(r+2s\le L-2\); the empty-choice row is nonincreasing as well.
-For \(n=mP\) with \(m\ge2\), \(P\) prime and \(P\ge3m\), take the nonunits with nonzero \(P\)-component as the independent set. By the Chinese remainder theorem the outside set has size \(m-1\); each of its vertices has at least \(P-1\) neighbors inside, taking the \(m\)-component zero.
+\begin{lemma}[Smoothing by an independent set]\label{lem:smoothing}
+Let \(U\) be an independent set of size \(L\) in a finite simple graph \(G\), and put \(b=|V(G)\setminus U|\). Suppose every vertex outside \(U\) has at least \(3b+2\) neighbors in \(U\). Then the coefficients of the independence polynomial of \(G\) are unimodal, with a maximum at \(\lfloor L/2\rfloor\).
+\end{lemma}
+
+\begin{proof}
+Fix a nonempty independent set \(S\) outside \(U\). Write \(s=|S|\), let \(d\) count the vertices of \(U\) with a neighbor in \(S\), and put \(r=L-d\). The independent sets whose intersection with \(V(G)\setminus U\) is exactly \(S\) contribute \(x^s(1+x)^r\). The empty outside choice contributes \((1+x)^L\).
+
+Write \(D_t(k)=\binom tk-\binom t{k-1}\), with binomial coefficients zero outside their support. For \(1\le k\le L/2\), Vandermonde's identity gives \(D_L(k)=\sum_i\binom di D_r(k-i)\). Whenever \(D_r(k-i)<0\) and \(0\le i\le d\), the reflected index \(i'=2k-r-1-i\) gives the opposite difference. Since \(i<i'\le d-1-i\), the reflected binomial weight is at least the original weight. If \(i=s\), the reflected weight is at least \(\binom d{s+1}\). As \(d\ge3b+2\ge3s+2\), this exceeds \(\binom ds\) by at least \(\binom ds\). Thus the loss from this outside choice is at most \(D_L(k)/\binom ds\).
+
+There are at most \(\binom bs\) outside choices of size \(s\). Their combined losses over all \(s\ge1\) are at most \(D_L(k)\sum_{s=1}^b\binom bs/\binom{3b+2}s\), strictly less than \(D_L(k)\) because each ratio is at most \(3^{-s}\). The coefficients therefore increase up to \(\lfloor L/2\rfloor\). Beyond that point each nonempty-choice row is nonincreasing because \(r+2s\le L-2\), and the empty-choice row is nonincreasing as well.
+\end{proof}
+
+To apply Lemma~\ref{lem:smoothing} when \(n=mP\) with \(m\ge2\), \(P\) prime and \(P\ge3m\), take the nonunits with nonzero \(P\)-component as \(U\). By the Chinese remainder theorem the outside set has size \(b=m-1\). Each outside vertex has at least \(P-1\ge3b+2\) neighbors in \(U\), obtained by taking the \(m\)-component zero.
 Now enumerate ordered prime factorizations below \(2^{34}\). Shapes of total multiplicity at most two have already been proved. There are at most ten distinct prime factors, by the product of the first eleven primes. A largest prime of multiplicity at least two is at most \(\sqrt n\). A largest prime of multiplicity one is at most 227023 after the preceding large-prime criterion, since otherwise \(P^2<3n\) would fail. For each shape the divisor count \(d\) is fixed. With smallest prime \(p\), a current upper cap \(V\) may be reduced to the minimum of \(V\) and
 \[
  \max\{8192,288p(d+3\lceil\log_2 V\rceil+12)^2,2304p^2\},
